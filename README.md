@@ -1,5 +1,19 @@
 # The Pulse Radio Network
 
+> [!NOTE]
+> **Pulse is fictional.** This is part of an original, creative fictional broadcasting universe. The Pulse concept
+> was developed by me over the years as a fictional broadcaster in a fictional world, using real-life counterparts
+> for inspiration.
+>
+> The station, its people, websites and history are invented. Real artists, venues, stations and events appear
+> only as part of the fiction. Apart from real people named as part of the canon, any resemblance to actual
+> persons is purely coincidental.
+>
+> It is a constantly evolving timeline as my creative process continues. Historical rules are ***bend, don't
+> break***. Events in the timeline can slightly alter real-life events, as long as they're not too drastic.
+>
+> All websites, for the most part, are fictional and have no real-life counterparts.
+
 [www.pulse.fm](https://www.pulse.fm): Worldwide
 
 [www.pulse.scot](https://www.pulse.scot): United Kingdom and Ireland
