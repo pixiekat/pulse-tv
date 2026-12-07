@@ -1,0 +1,312 @@
+# The Pulse Radio Network
+
+[www.pulse.fm](https://www.pulse.fm): Worldwide
+
+[www.pulse.scot](https://www.pulse.scot): United Kingdom and Ireland
+
+Inverness, Scotland (HQ - Main)
+
+Edinburgh, Scotland (HQ)
+
+Lerwick, Shetland (Orkney, Shetland opt out; home of the Norn revival)
+
+Dublin, Ireland (HQ) / Belfast, Northern Ireland (regional opt-out for news and weather)
+
+Cardiff, Wales (Pwls Cymru)
+
+Brighton, England (Regional office; entertainment and the international news gateway)
+
+Pulse na h-Alba
+
+- [pulse.scot](https://pulse.scot)
+- [pulse.co.uk/alba](https://pulse.co.uk/alba)
+
+Pulse na hÉireann
+
+- [pulse.ie](https://pulse.ie)
+- [pulse.co.uk/ireland](https://pulse.co.uk/ireland) (Northern Ireland centric)
+
+Pwls Cymru
+
+- [pulse.cymru](https://pulse.cymru)
+- [pulse.co.uk/wales](https://pulse.co.uk/wales)
+
+The Pulse Radio and Television Network, with its heart in the Scottish Highlands and its voice echoing through
+the valleys and over the lochs, has been a beacon of Scottish culture and entertainment since its inception. Here’s
+a brief history and schedule for this proud national broadcaster:
+
+## History
+
+Pulse is the modern name for a broadcaster whose roots go back to a family newspaper and the earliest days of the telegraph in Scotland.
+Each name reflects what the organisation believed it was at the time.
+
+| Era | Name | What it was |
+| --- | --- | --- |
+| Victorian era | **Caledonian Telegraph Company** | The telegraph company, founded in Inverness. Its paper archive, which reaches back to Queen Victoria's coronation in 1838, is still held by Pulse today. |
+| 1920s–1930s | **Caledonian Wireless & Telegraph** | Took up radio when wireless arrived, keeping the telegraph name and history. |
+| WWII era | **Highland Broadcasting Service (HBS)** | Wartime public service: radio, telegraph, news, morale, and the war **newsreels**. HBS was radio and telegraph only, with no television. Renamed because it had become a public broadcasting service rather than a wireless company, and because wartime broadcasts reached an international audience who knew "the Highlands", not "Caledonia". |
+| Post-war TV boom | **Scottish Broadcasting Corporation (SBC)** | The national institution, and the start of Pulse's television. **SBC1** launched shortly after the BBC Television Service and became a staple in every Scottish home. SBC1 is the ancestor of today's tv1. |
+| 1991 onwards | **Pulse** | A modern marketing name for the expansion, bringing the broadcaster into the future: tv1 Alba (St Andrew's Day 1991), tv1 (Christmas Day 1991), and the Celtic arms. |
+
+### The Founding Family
+
+<!-- Family name: TBD -->
+
+- Pulse began as a **family business**. Before it was a telegraph company, it was a **newspaper**, founded in
+  Scotland by a family with two roots:
+  - **The Norse side** came from **Norway to Shetland**. This is the family's deep tie to the islands, and part of
+    why the **Norn revival** at Pulse Lerwick matters so much.
+  - **The continental side** came from **mainland Europe to Brighton**, through the south coast.
+- The two lines met **near London**, where the family tree begins. One branch went north to **Scotland** and
+  founded the paper. The other kept its home in **Brighton**.
+- Because the newspaper came first, Pulse's **paper archive** goes back to Queen Victoria's coronation in 1838.
+- This is why **Brighton was the first outpost**. Pulse was not putting England first. The first telegraph trunk
+  line simply ran between two branches of the same family, with trusted relatives at both ends. The newspaper's
+  southern correspondents were cousins.
+
+### Continuity
+
+- tv1 is the same channel, and holds the same archive, as **SBC1**. It was modernised rather than replaced.
+  The coverage SBC1 broadcast, including the **Coronation in 1953** and the **wedding of Charles and Diana in 1981**,
+  is part of tv1's own history.
+- The legal and official name of tv1 is still **SBC**. You'll find it on the licence, in the small print, and in
+  the closedown announcement, even though the on-screen brand is Pulse tv1.
+- The Pulse Radio Network was founded in Inverness and expanded to Edinburgh, Lerwick, Dublin, Belfast, Cardiff,
+  and Brighton, with each office tailoring its content to the local culture and language.
+- Pulse na h-Alba, the Scottish Gaelic arm of the network, began broadcasting to preserve and celebrate Gaelic
+  language and culture.
+- Pulse na hÉireann and Pwls Cymru followed, serving Ireland and Wales with regional programming and music.
+  These were not territorial expansion. They were Pulse reaching out to its **Celtic roots**: the shared
+  languages, music and history of the Celtic nations, carried by one family of broadcasters.
+
+## Governance
+
+Scotland is an independent nation with its own Prime Minister and a Scottish Parliament with full powers.
+
+```text
+GOVERNMENT SIDE
+SBC Communications ── Cabinet Office department responsible for all communications
+└── Highland Communications Office (HCO) ── the broadcast regulator,
+                                              reporting to the Scottish Parliament and the Prime Minister
+
+BROADCASTER SIDE
+Caledonian Telegraph → Caledonian Wireless & Telegraph → HBS → SBC → Pulse (1991 brand)
+└── tv1 ── official/legal name: "SBC"
+```
+
+- **SBC Communications** is the Cabinet Office department that handles all communications. It took its name from
+  the corporation that had been Scotland's voice for decades.
+- The **Highland Communications Office (HCO)** sits inside SBC Communications. It regulates broadcasters at arm's
+  length from Pulse. Ofcom has no say over Scottish broadcasting.
+
+### The Charter
+
+These protections are locked into the charter itself. They are not policies that a future government can drop.
+
+- It is **illegal for broadcasters to discriminate against marginalised groups**.
+- It is **illegal for the HCO to appoint anyone who would ignore those duties**. This protects the regulator from
+  being captured by people hostile to its mission.
+
+### ScotCon (Scottish content rules)
+
+ScotCon works like Canada's CanCon, but goes further. It favours programming in Gàidhlig, Scots, and Norn.
+
+*Draft framework: the **LAMP** test. A programme or song qualifies when it meets enough of these criteria.*
+
+- **L**anguage: Gàidhlig, Scots, or Norn
+- **A**rtist: a Scottish performer or creator
+- **M**ade in Scotland: production or recording
+- **P**lace: set in or about Scotland
+
+*Draft quota:* 50% ScotCon in prime time. Minority-language programming carries extra weight; for example, Norn
+counts double and Gàidhlig counts one and a half. This gives broadcasters a real reason to commission it.
+
+## Languages
+
+Pulse is charged with teaching, preserving, and broadcasting Scotland's languages.
+
+- **Gàidhlig**: Pulse na h-Alba's reason to exist, with children's programming, news, music, and learner
+  programming.
+- **Scots**: programming and drama made *in* Scots, never Scots used as a comedy accent. Doric, Shetlandic, and
+  the Glasgow and Edinburgh varieties are all treated as the real language they are.
+- **Norn**: a revival project run from Pulse Lerwick, using archive recordings, old texts, folk rhymes, and
+  learner programming in the reconstructed language.
+
+## Accessibility
+
+Pulse's house standards:
+
+- **Audio description** is provided on **every** programme.
+- **Subtitles** are provided on everything, in English and Gàidhlig.
+- **British Sign Language (BSL)** is provided on news, sport, and major events.
+- Sport is offered with several audio options:
+  - English commentary
+  - Gàidhlig commentary, on Pulse na h-Alba
+  - An in-vision BSL feed
+  - **SFX-only**: crowd and pitch sound with no commentary. This suits Deaf and hard-of-hearing viewers,
+    neurodivergent fans, and anyone who would rather listen to the radio commentary instead.
+  - Audio-described commentary for blind and partially sighted fans
+
+## Network Infrastructure: Not London-Centric
+
+Nothing has to go through London.
+
+- **Brighton** is Pulse's southern gateway, and the outpost has existed since the Caledonian Telegraph days. The
+  providers, internet exchanges, data hubs, cable landings, and satellite teleports are all in southern England, so
+  Pulse collects its feeds there and relays them north on its own dedicated links.
+  - **Europe → Brighton → Inverness**: correspondents' reports and European feeds are packaged, subtitled, and
+    translated (including into Gàidhlig) before they are sent north.
+  - **North America → England → Inverness**: transatlantic feeds take the same route, including the exchange with
+    Phoenix News in Ottawa.
+- **Brighton was the first outpost.** In the Victorian era, running lines *through* the Highlands was the hard part, and the telegraph followed the
+  railways, which reached Inverness only in the 1850s–60s. Caledonian Telegraph's first priority was therefore a single trunk line south.
+  The glens and islands were connected later, one hard-won project at a time. The submarine link to Lerwick was a feat in itself.
+- The Celtic offices (Edinburgh, Lerwick, Dublin, Belfast, and Cardiff) link to Inverness directly.
+- Brighton also gives the network **redundancy**: the south can keep things running if the northern links fail.
+- The same logic held in every era: telegraph, cable, and newsreel film through the southern ports; the 1950s
+  Eurovision link across the Channel; satellite reception in the south-west from the 1960s; and today's fibre and
+  exchanges.
+
+## Pulse Sport
+
+Pulse Sport is officially impartial. In practice, everyone is a wee bit Celtic. 🍀
+
+- **SPFL**: every match, Celtic and Hearts above all.
+- **SWPL**: Scottish women's football.
+- **Scotland's national teams**, men's and women's.
+- **Chelsea Women**, and *only* Chelsea Women, from the English women's game.
+- **Premier League**: produced by **Pulse Brighton**, since covering the English game is a natural fit for the
+  England-facing office. It's every bit as impartial as the Scottish coverage, which is to say it leans Chelsea. 💙
+
+## Schedule
+
+- Pulse One (TV): This channel offers a mix of pop and new music alongside Scottish
+  programming. It is available on Freeview and Sky, with a +1 time shift channel.
+  Although the modern version was launched on 25 December 1991, it is essentially the spiritual successor to
+  Highland Broadcasting Service/Scottish Broadcasting Corporation and SBC1 in the 50s.
+- Pulse Two (Radio): focused on contemporary Scottish sounds, folk, Celtic, and Gaelic music. It's the go-to
+  station for traditional and modern Scottish tunes.
+- Pulse Three (Radio): launched in the 1990s for the new wave and alternative boom (exact date TBD), this station
+  caters to the new wave and alternative crowd. (Pulse One and Pulse Two radio are the historical services.)
+- Pulse Four (Radio): rock and metal.
+- Pulse News & Sport: the latest current affairs, sports coverage, and political commentary, with a Scottish
+  perspective.
+- Pulse Talk: public affairs and political drive-time shows; the voice of Scotland's conscience.
+- Pulse TV2: aimed at women and young adults, this channel began on 1 January 1999 and features a mix of lifestyle
+  and entertainment programming.
+- Pulse TV3: aimed at young adults. It airs children's programming during the day and switches to shows for young
+  adults in the evening, including US and Canadian imports.
+- weePulse: launched on 1 July 2019, this channel is dedicated to the wee ones, with programming from 7am to 7pm.
+  Outside Scotland it's branded **tinyPulse**, because "wee" is Scottish and "tiny" reads naturally elsewhere.
+  Both brands share the same graphics: a **little mouse with oversized round glasses, peeking out from behind the Pulse logo**. It fits either
+  name, so only the word changes. (In Scotland, the mouse is a nod to Burns's "To a Mouse": *wee, sleekit,
+  cow'rin, tim'rous beastie*.)
+  The mouse is called **Hamish**, or **Hamish Burns** in full, after the poet.
+
+In Scotland, Pulse is a commercial-free broadcaster funded by the television licence. Outside Scotland, it is
+commercially funded. The UK services already existed before independence and were kept as part of the
+independence settlement. (Still being considered: an "advert-lite" model to set the UK versions apart.)
+This model allows for a rich mix of content that is both distinctly Scottish and widely
+appealing.
+
+## weePulse Flagship: *Hamish*
+
+weePulse's flagship cartoon is a gentle, everyday show in the spirit of *Arthur*, starring the channel's mascot.
+
+- **Hamish Burns** ("Hamish"): a bookish little **mouse with oversized round glasses**. He is curious, kind,
+  sometimes anxious, and always thinking. He's named after Robert Burns, author of "To a Mouse".
+- **Isla**: Hamish's best friend, a **Scottish wildcat**. She looks fierce but is soft-hearted and fiercely loyal.
+  A cat and a mouse who are best friends, in the tradition of Tod and Copper or Bambi and Thumper. Isla also gives
+  the show a gentle way to teach children about the critically endangered Scottish wildcat.
+
+- **Hogmanay special:** Hamish is desperate to stay up for the bells. It airs **18:00–19:00 on 31 December**, the
+  last hour before weePulse signs off. It ends with a wee pretend-midnight countdown at 7pm, so the little
+  ones can bring in the New Year with Hamish and still be in bed on time.
+
+*Draft ideas (not yet canon):*
+- **Setting:** a cosy Highland village near Inverness, with a school, a library, a wee harbour, and consistently
+  awful weather.
+- **Other friends:** a dozy Highland coo, a chatty red squirrel, a visiting Shetland puffin who brings in Norn
+  and Shetland dialect, and a shy otter who speaks Gàidhlig.
+- **Episode formula:** a real childhood problem, gently resolved, with a Scots or Gàidhlig word of the day.
+- **Specials:** Burns Night (Hamish's namesake), Hogmanay, St Andrew's Day, and the Highland Games.
+
+## Network
+
+### Radio
+
+| Channel | Description | Website |
+| --- | --- | --- |
+| Pulse1 | Pop, new music | [www.pulse.scot/one](https://www.pulse.scot/one) |
+| Pulse Two | Contemporary, Scottish sounds, folk, Celtic, Gaelic | [www.pulse.scot/two](https://www.pulse.scot/two) |
+| Pulse3 | New wave, alternative | [www.pulse.scot/three](https://www.pulse.scot/three) |
+| Pulse4 | Rock, metal | [www.pulse.scot/four](https://www.pulse.scot/four) |
+| News | | [www.pulse.scot/news](https://www.pulse.scot/news) |
+| Sport | | [sport.pulse.scot](https://sport.pulse.scot) |
+| Talk | Public affairs, political drive time | [www.pulse.scot/talk](https://www.pulse.scot/talk) |
+| Pulse na h-Alba | Broadcast in Scottish Gaelic | [alba.pulse.scot](https://alba.pulse.scot) |
+| Pulse na hÉireann | | [www.pulse.ie](https://www.pulse.ie) |
+| Pwls Cymru | Broadcast in Welsh | [www.pwls.cymru](https://www.pwls.cymru) |
+
+### Television
+
+| Channel | Description | Time Shift Channel | Regions | Website |
+| --- | --- | --- | --- | --- |
+| tv1 | Official name: SBC. Launched 25 December 1991, Freeview & Sky (In early 50's as SBC1) | Pulse+1 | UK, Ireland | [www.pulse.co.uk/tv1](https://www.pulse.co.uk/tv1) |
+| tv1 Alba | Launched 30 November 1991 (St Andrew's Day), Freeview | Pulse+1 | Scotland | [www.pulse.scot/tv1](https://www.pulse.scot/tv1) |
+| tv2 | Launched 1 January 1999, Freeview & Sky. Aimed at women and young adults (In 60's as SBC2) | Pulse2+1 | Ireland, Northern Ireland (regional programming), Scotland, England, Wales | [www.pulse.scot/tv2](https://www.pulse.scot/tv2), [www.pulse.ie/tv](https://www.pulse.ie/tv) |
+| tv3 | Launched 1 October 2017, Freeview. Aimed at young adults. Children's programming in the daytime and programmes for young adults in the evening. Airs young adult in-house programming from the Celtic nations, supplemented with Canadian, Australian, and New Zealand imports. Joins Pulse News overnight | Pulse3+1 | Scotland, England, Wales, Ireland (regional variant), and Northern Ireland | [www.pulse.scot/tv3](https://www.pulse.scot/tv3) |
+| weePulse / tinyPulse | Launched 1 July 2019, aimed at tots and children. Runs 7 to 7. Branded **weePulse** in Scotland and **tinyPulse** elsewhere. | Full service catch up on app | UK, Ireland | [www.pulse.scot/weepulse](https://www.pulse.scot/weepulse), [www.pulse.co.uk/tinypulse](https://www.pulse.co.uk/tinypulse) |
+
+Historically, SBC1 and SBC2 were simply the first and second **general channels**, with SBC2 acting as an
+extension of SBC1. SBC2 changed to its current format, aimed at women and young adults, when it relaunched
+as tv2 on 1 January 1999, to keep up with the times.
+
+#### How the line-up looked over time
+
+| Period | Channel 1 | Channel 2 | Channel 3 | Channel 4 |
+| --- | --- | --- | --- | --- |
+| Early '50s–'60s | SBC1 | — | — | — |
+| '60s–1991 | SBC1 | SBC2 | — | — |
+| 1991–1998 | **tv1** (Pulse brand) | SBC2 (old name kept) | — | — |
+| 1999–2017 | tv1 | **tv2** (new format) | — | — |
+| 2017–2019 | tv1 | tv2 | **tv3** | — |
+| 2019– | tv1 | tv2 | tv3 | **weePulse** (tinyPulse outside Scotland) |
+
+The rebrand was staggered because of **funding**. Before independence, the money didn't stretch to
+relaunching every channel at once, so tv1 got the new look first and SBC2 waited until 1999. The tv2
+relaunch was paid for with **devolution-era funding**, after the 1997 referendum and the Scotland Act 1998,
+as the new Scottish Parliament was being set up.
+
+From 1991 to 1998, listings showed the brand-new Pulse **tv1** sitting next to the old **SBC2**:
+
+```text
+SCOTLAND
+  tv1    7.00  Some Programme
+  SBC2   7.00  Some Programme
+```
+
+tv1 Alba is the Scotland-exclusive variant of tv1, available in Scotland and the Islands. It includes news
+divisions for the Borders, Glasgow, Edinburgh, the Highlands, and the Islands.
+
+In Scotland, tv1 is the national broadcaster. It remains commercial-free and is funded by the television licence.
+Outside Scotland, tv1 is commercially funded, and that revenue supports the Scottish broadcasts. Much of the
+content made for Scotland is not available outside its borders.
+
+## Continuity Notes
+
+<!-- Resolved questions are logged here so the reasoning isn't lost. -->
+
+**Settled**
+
+- **HBS and TV:** HBS was radio, telegraph, and wartime newsreels only. Television began with SBC and SBC1.
+- **Pulse Three (radio) vs tv3:** the radio station dates from the 1990s new wave and alternative boom. tv3 is
+  the 2017 launch. Pulse One and Pulse Two radio are the historical services.
+
+**Settled for now (may be revised)**
+
+- **Ireland:** Pulse na hÉireann serves Ireland proper. Northern Ireland is a regional opt-out run from Belfast
+  for regional programming such as news and weather.
+- **UK services after independence:** the UK versions are advertising-funded, and the Scottish versions are
+  licence-funded. The UK services existed before independence and were kept as part of the independence
+  settlement. An "advert-lite" model for the UK versions is still being considered.
