@@ -72,11 +72,51 @@ Each name reflects what the organisation believed it was at the time.
     why the **Norn revival** at Pulse Lerwick matters so much.
   - **The continental side** came from **mainland Europe to Brighton**, through the south coast.
 - The two lines met **near London**, where the family tree begins. One branch went north to **Scotland** and
-  founded the paper. The other kept its home in **Brighton**.
+  founded the paper in **1822**. The other kept its home in **Brighton**.
+  <!-- 1822 is chosen so the paper is never the "first": it comes after The Scotsman (1817), the
+       Inverness Courier (1817) and The Manchester Guardian (1821). Bend, don't break. Paper name: TBD. -->
 - Because the newspaper came first, Pulse's **paper archive** goes back to Queen Victoria's coronation in 1838.
+  The Caledonian paper **shared its coronation coverage** with *The Scotsman*, *The Manchester Guardian*
+  (today's *Guardian*), *The Observer*, *The Times*, *The Glasgow Herald* (today's *Herald*), and the
+  *Londonderry Sentinel*, then less than a decade old.
+  *(Bend, don't break.)*
 - This is why **Brighton was the first outpost**. Pulse was not putting England first. The first telegraph trunk
   line simply ran between two branches of the same family, with trusted relatives at both ends. The newspaper's
   southern correspondents were cousins.
+- The family are **life peers** and hold **permanent seats on the Pulse board**. This keeps the founding
+  family's voice and heritage at the heart of the network. They **do not have full veto power**, though, so no
+  single family or faction can override the board or the charter. This protects Pulse's independence.
+
+### Notable Coverage in the Archive
+
+The paper was founded in 1822, about 46 years after American independence and too late to cover the War of 1812.
+The newspaper, Caledonian Telegraph, and later HBS still cover a remarkable span:
+
+- Queen Victoria's coronation (1838), with coverage shared among the partner papers
+- The American Civil War (1861–1865)
+- The Spanish–American War (1898)
+- Harry Houdini's career (from the 1890s) and his death (1926)
+- The sinking of the Titanic (1912). The ship was built in Belfast, and its distress signals went out by wireless,
+  a story close to a telegraph and wireless company's heart.
+- The assassination of Archduke Franz Ferdinand (1914), the spark of the First World War
+- The First World War (1914–1918)
+- Lenin taking power in the October Revolution (1917)
+- The founding of the Soviet Union (1922)
+- Charles Lindbergh's solo transatlantic flight (1927)
+- Amelia Earhart's solo transatlantic flight (1932), which landed near Londonderry in Northern Ireland, and her
+  disappearance in 1937
+- The Great Depression
+- The Second World War, covered by HBS on radio and in newsreels
+- The dissolution of the Soviet Union (1991). Gorbachev resigned on **25 December 1991**, the same night
+  tv1 launched, so the new Pulse flagship's first night carried one of the century's biggest stories. The
+  launch was both fortunate and unfortunate: the carefully planned opening-night schedule was largely
+  taken over by news coverage. (Gorbachev's televised resignation came at about 4pm GMT, an hour after
+  the Queen's Christmas message.) Pulse had no 24-hour news channel yet, so overnight tv1 **handed off to Pulse
+  Radio's rolling news**, simulcast under a caption card, to keep viewers with the story. Meanwhile **SBC2 took
+  over some of tv1's displaced launch programmes**. That produced a lovely quirk: part of the brand-new tv1's
+  launch day actually went out under the old SBC2 name. Putting the news on SBC2 instead was never really an option: tv1
+  (SBC1) is the historic prime channel, the heritage home of national moments, so the big story went there,
+  even on its own launch night.
 
 ### Continuity
 
@@ -120,6 +160,13 @@ These protections are locked into the charter itself. They are not policies that
 - It is **illegal for broadcasters to discriminate against marginalised groups**.
 - It is **illegal for the HCO to appoint anyone who would ignore those duties**. This protects the regulator from
   being captured by people hostile to its mission.
+- **The archive is a charter duty.** Pulse is **digitising the entire Caledonian Telegraph archive** (in
+  progress): the family newspaper, the telegraph records, and everything back to Queen Victoria's 1838
+  coronation. It forms part of Scotland's national heritage.
+  - **Full access** is free for anyone with a **Scot ID** (Scottish national insurance number). Pulse never
+    handles usernames, passwords, or the ID number itself. Viewers sign in through the national identity
+    service at `accounts.gov.scot`, which only confirms to Pulse that they're eligible.
+  - **A selection of the archive** is free to everyone, worldwide, on `pulse.fm`.
 
 ### ScotCon (Scottish content rules)
 
@@ -223,6 +270,15 @@ independence settlement. (Still being considered: an "advert-lite" model to set 
 This model allows for a rich mix of content that is both distinctly Scottish and widely
 appealing.
 
+## Pulse Player
+
+Pulse Player is Pulse's streaming and catch-up service.
+
+- **Sign-in** uses the same national identity service as the archive, `accounts.gov.scot` ("Sign in with Scot
+  ID"). Pulse never handles usernames, passwords, or ID numbers. It only receives confirmation that the viewer is
+  eligible, plus a Pulse-specific pseudonymous ID.
+- The same sign-in also works for other Scottish public services. Pulse Player is just one of them.
+
 ## weePulse Flagship: *Hamish*
 
 weePulse's flagship cartoon is a gentle, everyday show in the spirit of *Arthur*, starring the channel's mascot.
@@ -306,6 +362,13 @@ divisions for the Borders, Glasgow, Edinburgh, the Highlands, and the Islands.
 In Scotland, tv1 is the national broadcaster. It remains commercial-free and is funded by the television licence.
 Outside Scotland, tv1 is commercially funded, and that revenue supports the Scottish broadcasts. Much of the
 content made for Scotland is not available outside its borders.
+
+## Related Links
+
+- licensing.gov.scot: TV Licensing platform for handling TV licences.
+- accounts.gov.scot: Government services single sign-on service.
+- hco.gov.scot: Highland Communications Office
+- broadcasting.gov.scot: SBC Communications cabinet office.
 
 ## Continuity Notes
 
