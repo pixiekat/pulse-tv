@@ -70,8 +70,13 @@ Each name reflects what the organisation believed it was at the time.
   Scotland by a family with two roots:
   - **The Norse side** came from **Norway to Shetland**. This is the family's deep tie to the islands, and part of
     why the **Norn revival** at Pulse Lerwick matters so much.
-  - **The continental side** came from **mainland Europe to Brighton**, through the south coast.
-- The two lines met **near London**, where the family tree begins. One branch went north to **Scotland** and
+  - **The continental side** were **Dutch printers and traders** from the Low Countries. They crossed in the
+    **1600s**, when skilled Dutch migrants came to Britain for trade and specialist crafts such as printing,
+    and landed on the Sussex coast at Brighthelmstone (Brighton's old name) and the nearby port of Shoreham.
+    They brought the news trade with them: the very first English-language corantos were printed in
+    Amsterdam in 1620.
+- The two lines met **near London**, among the city's Dutch and Scandinavian communities, and that is where the
+  family tree begins. One branch went north to **Scotland** and
   founded the paper in **1822**. The other kept its home in **Brighton**.
   <!-- 1822 is chosen so the paper is never the "first": it comes after The Scotsman (1817), the
        Inverness Courier (1817) and The Manchester Guardian (1821). Bend, don't break. Paper name: TBD. -->
@@ -80,9 +85,28 @@ Each name reflects what the organisation believed it was at the time.
   (today's *Guardian*), *The Observer*, *The Times*, *The Glasgow Herald* (today's *Herald*), and the
   *Londonderry Sentinel*, then less than a decade old.
   *(Bend, don't break.)*
+- **The family's white whale:** the archive is rumoured to hold an **eighth surviving copy of a 1621 London
+  coranto**. Only seven copies are known to exist, printed between 24 September and 4 November 1621. The
+  Dutch side handed it down for two centuries before the 1822 paper was founded. The archive digitisation
+  project may finally confirm it. *(Bend, don't break: the seven known copies stay the known ones.)*
 - This is why **Brighton was the first outpost**. Pulse was not putting England first. The first telegraph trunk
   line simply ran between two branches of the same family, with trusted relatives at both ends. The newspaper's
   southern correspondents were cousins.
+- Everything that predates the paper is held in a **family trust**: the rumoured 1621 coranto, the 1820–21
+  letters and pamphlets, and the printing-family papers. It has been carefully preserved and passed down
+  through the generations. The trust **lends** these items to the Pulse archive for digitisation, so they
+  stay protected as family heritage while being shared with the nation.
+- **Family properties.** The family has no castle, but four centuries have left a few properties, one for each
+  branch of the family:
+  - **The Highland estate near Inverness**: a modest 19th-century country house, built once the paper prospered
+    and the railway arrived. It is the family seat and the home of the trust's archive vault.
+  - **A Brighton Regency townhouse**: a stucco terrace house from the Prince Regent era, facing the sea.
+  - **A Lerwick lodberry**: one of Lerwick's old waterfront merchant houses, with its own private pier, from
+    the trading days of the Dutch herring fleet.
+  - **A London townhouse (sold)**: bought after the Great Fire of 1666, once the family was established enough
+    to need a base in the city. It was only ever a place to stay while doing business, and as rail, then
+    air travel, and now the internet made the trips less necessary, it was eventually sold. It survives
+    today only in the trust's records.
 - The family are **life peers** and hold **permanent seats on the Pulse board**. This keeps the founding
   family's voice and heritage at the heart of the network. They **do not have full veto power**, though, so no
   single family or faction can override the board or the charter. This protects Pulse's independence.
@@ -92,6 +116,10 @@ Each name reflects what the organisation believed it was at the time.
 The paper was founded in 1822, about 46 years after American independence and too late to cover the War of 1812.
 The newspaper, Caledonian Telegraph, and later HBS still cover a remarkable span:
 
+- *Before the paper (unofficial):* family members wrote accounts of **George III's funeral (1820)** and
+  **George IV's coronation (1821)** in letters, pamphlets, and freelance pieces. The Brighton branch lived in
+  the Prince Regent's favourite town. These papers are part of the family archive, though they predate the
+  1822 newspaper itself.
 - Queen Victoria's coronation (1838), with coverage shared among the partner papers
 - The American Civil War (1861–1865)
 - The Spanish–American War (1898)
