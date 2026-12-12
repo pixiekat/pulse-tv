@@ -317,11 +317,12 @@ weePulse's flagship cartoon is a gentle, everyday show in the spirit of *Arthur*
   A cat and a mouse who are best friends, in the tradition of Tod and Copper or Bambi and Thumper. Isla also gives
   the show a gentle way to teach children about the critically endangered Scottish wildcat.
 
-- **Hogmanay special:** Hamish is desperate to stay up for the bells. It airs **18:00–19:00 on 31 December**, the
-  last hour before weePulse signs off. It ends with a wee pretend-midnight countdown at 7pm, so the little
+- **Hogmanay special:** Hamish is desperate to stay up for the bells. It airs **18:00–19:00 on 31 December**,
+  the last hour before weePulse signs off. It ends with a wee pretend-midnight countdown at 7pm, so the little
   ones can bring in the New Year with Hamish and still be in bed on time.
 
 *Draft ideas (not yet canon):*
+
 - **Setting:** a cosy Highland village near Inverness, with a school, a library, a wee harbour, and consistently
   awful weather.
 - **Other friends:** a dozy Highland coo, a chatty red squirrel, a visiting Shetland puffin who brings in Norn
