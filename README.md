@@ -237,10 +237,12 @@ Pulse's house standards:
 - **Audio description** is provided on **every** programme.
 - **Subtitles** are provided on everything, in English and Gàidhlig.
 - **British Sign Language (BSL)** is provided on news, sport, and major events.
-- Sport is offered with several audio options:
-  - English commentary
-  - Gàidhlig commentary, on Pulse na h-Alba
+- Sport is offered with several audio and viewing options:
+  - **Commentary**: the regular English commentary
+  - **Alt commentary**: with football coaches and players on the mic
+  - **Gàidhlig and Norn commentary**, on tv1 Alba (Pulse na h-Alba)
   - An in-vision BSL feed
+  - Subtitles
   - **SFX-only**: crowd and pitch sound with no commentary. This suits Deaf and hard-of-hearing viewers,
     neurodivergent fans, and anyone who would rather listen to the radio commentary instead.
   - Audio-described commentary for blind and partially sighted fans
