@@ -69,12 +69,17 @@ Each name reflects what the organisation believed it was at the time.
 - Pulse began as a **family business**. Before it was a telegraph company, it was a **newspaper**, founded in
   Scotland by a family with two roots:
   - **The Norse side** came from **Norway to Shetland**. This is the family's deep tie to the islands, and part of
-    why the **Norn revival** at Pulse Lerwick matters so much.
+    why the **Norn revival** at Pulse Lerwick matters so much. They were very likely **fishers** at the start,
+    which is why the newspaper has always been grounded in the **trades and working people**: weather, the sea,
+    the herring markets, and news written for the people doing the work.
   - **The continental side** were **Dutch printers and traders** from the Low Countries. They crossed in the
     **1600s**, when skilled Dutch migrants came to Britain for trade and specialist crafts such as printing,
     and landed on the Sussex coast at Brighthelmstone (Brighton's old name) and the nearby port of Shoreham.
     They brought the news trade with them: the very first English-language corantos were printed in
-    Amsterdam in 1620.
+    Amsterdam in 1620. This side gives the family its **arts and culture**, and a continental, metropolitan
+    outlook, a little Parisian, a little Mediterranean, to balance the Norse side's Scandinavian roots. That
+    spirit lives on in Brighton.
+  - Together, the two sides made the family what it has always been: **tradespeople and scholars**.
 - The two lines met **near London**, among the city's Dutch and Scandinavian communities, and that is where the
   family tree begins. One branch went north to **Scotland** and
   founded the paper in **1822**. The other kept its home in **Brighton**.
@@ -220,6 +225,10 @@ Pulse is charged with teaching, preserving, and broadcasting Scotland's language
   the Glasgow and Edinburgh varieties are all treated as the real language they are.
 - **Norn**: a revival project run from Pulse Lerwick, using archive recordings, old texts, folk rhymes, and
   learner programming in the reconstructed language.
+  - **Partner: Shetland Islands Broadcasting Company (SIBC).** Lerwick's own independent local radio station
+    works with Pulse Lerwick, especially on languages: everyday airtime for Shetlandic and for the Norn revival,
+    so the language reaches people on the station they already listen to. The two also share archive recordings
+    and local news.
 
 ## Accessibility
 
@@ -385,8 +394,10 @@ SCOTLAND
   SBC2   7.00  Some Programme
 ```
 
-tv1 Alba is the Scotland-exclusive variant of tv1, available in Scotland and the Islands. It includes news
-divisions for the Borders, Glasgow, Edinburgh, the Highlands, and the Islands.
+tv1 Alba is the Scottish and Gàidhlig version of tv1, branded on screen as **Pulse na h-Alba**, and available in
+Scotland and the Islands. It usually carries the same schedule as tv1, with its own special programming,
+especially programmes about and for the north. It works much like BBC One alongside BBC One Scotland and BBC
+Scotland. It includes news divisions for the Borders, Glasgow, Edinburgh, the Highlands, and the Islands.
 
 In Scotland, tv1 is the national broadcaster. It remains commercial-free and is funded by the television licence.
 Outside Scotland, tv1 is commercially funded, and that revenue supports the Scottish broadcasts. Much of the
