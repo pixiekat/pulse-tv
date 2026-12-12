@@ -318,6 +318,44 @@ Pulse Player is Pulse's streaming and catch-up service.
   eligible, plus a Pulse-specific pseudonymous ID.
 - The same sign-in also works for other Scottish public services. Pulse Player is just one of them.
 
+## Overnights
+
+Pulse never signs off. Overnight it keeps a human on duty in a different way on each side of the network.
+
+- **Music radio** keeps **live DJs** overnight, with requests and dedications for the night shift.
+- **Pulse News** (radio and TV) has no anchored programmes or presenters overnight, but the **news desk stays
+  staffed**, so breaking stories are still handled as they happen. tv3 joins Pulse News overnight.
+
+### The overnight wheel
+
+Overnight, Pulse News feels like an international news channel, in the style of BBC World News or CNN
+International, made for a worldwide audience as much as a Scottish one. It runs on a wheel:
+
+- **Newsreader bulletins**: short, tight headline bulletins on a loop, in the style of CNN Headline News, so anyone
+  tuning in at 3am is caught up in minutes.
+- **Pulse Sport highlights**: repeats of the day's and week's action.
+- **Pulse Tech**: repeats of the 30-minute documentary strand.
+- **Newspods**: short citizen-journalism reports (see below).
+
+### Newspods
+
+Newspods take their name and spirit from the "pods" of the old Current TV: short pieces made by viewers rather
+than by Pulse staff.
+
+- **Licence holders in Scotland get precedence.** They fund Pulse, so their newspods come first.
+- **Pulse Global** takes submissions from around the world. They are not only news: arts, culture, music, books
+  and more are all welcome.
+- Every newspod must meet Pulse's **governance and charter**. The overnight news desk checks submissions
+  before they air, and newspods are clearly labelled as citizen reports on screen.
+- **No bounty for danger:** payment and prominence never rise because footage was riskier to get.
+- **Safety comes first.** The submission form sets out the guidelines and governance clearly, and Pulse will
+  not take anything that put the contributor in danger to make. This is applied with **discretion**: people
+  who already live in war zones have no choice about the danger, and their stories are important to see. The
+  aim is to never encourage untrained observers to go looking for war zones or dangerous places.
+- **Duty of care:** contributors in conflict zones get a contact on the news desk and signposting to support.
+- **Contributor protection:** location metadata stripped automatically, and options to blur   faces or stay
+  anonymous, which protects those in regions with regimes with restrictions on speech.
+
 ## weePulse Flagship: *Hamish*
 
 weePulse's flagship cartoon is a gentle, everyday show in the spirit of *Arthur*, starring the channel's mascot.
