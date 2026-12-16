@@ -222,7 +222,9 @@ Pulse is charged with teaching, preserving, and broadcasting Scotland's language
 - **Gàidhlig**: Pulse na h-Alba's reason to exist, with children's programming, news, music, and learner
   programming.
 - **Scots**: programming and drama made *in* Scots, never Scots used as a comedy accent. Doric, Shetlandic, and
-  the Glasgow and Edinburgh varieties are all treated as the real language they are.
+  the Glasgow and Edinburgh varieties are all treated as the real language they are. Affectionate self-satire
+  made in Scotland (think Scot Squad or Still Game) is the exception: Scots laughing with themselves, not being
+  laughed at.
 - **Norn**: a revival project run from Pulse Lerwick, using archive recordings, old texts, folk rhymes, and
   learner programming in the reconstructed language.
   - **Partner: Shetland Islands Broadcasting Company (SIBC).** Lerwick's own independent local radio station
