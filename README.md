@@ -51,8 +51,17 @@ a brief history and schedule for this proud national broadcaster:
 
 ## History
 
-Pulse is the modern name for a broadcaster whose roots go back to a family newspaper and the earliest days of the telegraph in Scotland.
+Pulse is the modern name for a broadcaster whose roots go back to a family newspaper and the earliest days of
+  the telegraph in Scotland.
 Each name reflects what the organisation believed it was at the time.
+
+> [!IMPORTANT]
+> When the Telegraph Act brought Britain's inland telegraph companies under the General Post Office from 1870,
+>  the Highland and island lines were left with Caledonian. They were too remote and too costly to take on, and
+>  the Post Office ran them under contract through the company that had built them. A family member working in
+>  Whitehall helped negotiate the arrangement, protecting Caledonian's staff, its lines and its archive. It
+>  mirrors how Hull kept its own telephone system for over a century, and it suited a nation that had always kept
+>  its own law, church and schools within the Union.
 
 | Era | Name | What it was |
 | --- | --- | --- |
@@ -72,6 +81,12 @@ Each name reflects what the organisation believed it was at the time.
     why the **Norn revival** at Pulse Lerwick matters so much. They were very likely **fishers** at the start,
     which is why the newspaper has always been grounded in the **trades and working people**: weather, the sea,
     the herring markets, and news written for the people doing the work.
+  - The Norse side crossed from Norway to Shetland in the mid-1500s, not long after the islands passed to the
+    Scottish crown, when Norn was still spoken on every pier. An account of the voyage, kept by one of the family,
+    survives in the family archive, along with early correspondence written in both Norn and Scots. These are
+    some of the few written records of everyday Norn, and part of why the family has always   backed its revival.
+    The archive remains private, though portions have been gifted to the
+    Shetland Museum and Archives.
   - **The continental side** were **Dutch printers and traders** from the Low Countries. They crossed in the
     **1600s**, when skilled Dutch migrants came to Britain for trade and specialist crafts such as printing,
     and landed on the Sussex coast at Brighthelmstone (Brighton's old name) and the nearby port of Shoreham.
@@ -115,6 +130,11 @@ Each name reflects what the organisation believed it was at the time.
 - The family are **life peers** and hold **permanent seats on the Pulse board**. This keeps the founding
   family's voice and heritage at the heart of the network. They **do not have full veto power**, though, so no
   single family or faction can override the board or the charter. This protects Pulse's independence.
+- The family were never lairds, but they were known and trusted in the villages along the telegraph lines, and
+  some sat on local councils. They founded institutions rather than places: a free reading room at the paper's
+  office for working people, and generations of quiet support for the Shetland Library, with donations of money
+  and books, and backing for literacy among island and fishing families. A printing family wanted everyone to
+  be able to read the news.
 
 ### Notable Coverage in the Archive
 
@@ -196,6 +216,9 @@ These protections are locked into the charter itself. They are not policies that
 - **The archive is a charter duty.** Pulse is **digitising the entire Caledonian Telegraph archive** (in
   progress): the family newspaper, the telegraph records, and everything back to Queen Victoria's 1838
   coronation. It forms part of Scotland's national heritage.
+  - **Approved personal correspondence** from the founding family's trust, including letters and first-hand accounts
+  reaching back to the Union of the Crowns in 1603, is digitised alongside the paper and telegraph records, with
+  the trust deciding what is shared.
   - **Full access** is free for anyone with a **Scot ID** (Scottish national insurance number). Pulse never
     handles usernames, passwords, or the ID number itself. Viewers sign in through the national identity
     service at `accounts.gov.scot`, which only confirms to Pulse that they're eligible.
