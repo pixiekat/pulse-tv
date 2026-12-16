@@ -205,14 +205,14 @@ These protections are locked into the charter itself. They are not policies that
 
 ScotCon works like Canada's CanCon, but goes further. It favours programming in Gàidhlig, Scots, and Norn.
 
-*Draft framework: the **LAMP** test. A programme or song qualifies when it meets enough of these criteria.*
+*The **LAMP** test. A programme or song qualifies when it meets enough of these criteria.*
 
 - **L**anguage: Gàidhlig, Scots, or Norn
 - **A**rtist: a Scottish performer or creator
 - **M**ade in Scotland: production or recording
 - **P**lace: set in or about Scotland
 
-*Draft quota:* 50% ScotCon in prime time. Minority-language programming carries extra weight; for example, Norn
+50% ScotCon in prime time. Minority-language programming carries extra weight; for example, Norn
 counts double and Gàidhlig counts one and a half. This gives broadcasters a real reason to commission it.
 
 ## Languages
@@ -365,6 +365,8 @@ weePulse's flagship cartoon is a gentle, everyday show in the spirit of *Arthur*
 - **Isla**: Hamish's best friend, a **Scottish wildcat**. She looks fierce but is soft-hearted and fiercely loyal.
   A cat and a mouse who are best friends, in the tradition of Tod and Copper or Bambi and Thumper. Isla also gives
   the show a gentle way to teach children about the critically endangered Scottish wildcat.
+- **Setting:** a cosy Highland village near Inverness, with a school, a library, a wee harbour, and consistently
+  awful weather.
 
 - **Hogmanay special:** Hamish is desperate to stay up for the bells. It airs **18:00–19:00 on 31 December**,
   the last hour before weePulse signs off. It ends with a wee pretend-midnight countdown at 7pm, so the little
@@ -372,8 +374,6 @@ weePulse's flagship cartoon is a gentle, everyday show in the spirit of *Arthur*
 
 *Draft ideas (not yet canon):*
 
-- **Setting:** a cosy Highland village near Inverness, with a school, a library, a wee harbour, and consistently
-  awful weather.
 - **Other friends:** a dozy Highland coo, a chatty red squirrel, a visiting Shetland puffin who brings in Norn
   and Shetland dialect, and a shy otter who speaks Gàidhlig.
 - **Episode formula:** a real childhood problem, gently resolved, with a Scots or Gàidhlig word of the day.
