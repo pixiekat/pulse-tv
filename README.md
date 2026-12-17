@@ -435,6 +435,7 @@ weePulse's flagship cartoon is a gentle, everyday show in the spirit of *Arthur*
 | tv2 | Launched 1 January 1999, Freeview & Sky. Aimed at women and young adults (In 1960s as SBC2) | Pulse2+1 | Ireland, Northern Ireland (regional programming), Scotland, England, Wales | [www.pulse.scot/tv2](https://www.pulse.scot/tv2), [www.pulse.ie/tv](https://www.pulse.ie/tv) |
 | tv3 | Launched 1 October 2005, Freeview. Aimed at young adults. Children's programming in the daytime and programmes for young adults in the evening. Airs young adult in-house programming from the Celtic nations, supplemented with Canadian, Australian, and New Zealand imports. Joins the Pulse newsdesk overnight. | Pulse3+1 | Scotland, England, Wales, Ireland (regional variant), and Northern Ireland | [www.pulse.scot/tv3](https://www.pulse.scot/tv3) |
 | weePulse / tinyPulse | Relaunched as weePulse on 1 July 2000. Formerly SBC Kids (from the 1970s). Aimed at tots and children. Runs 7 to 7. Branded **weePulse** in Scotland and **tinyPulse** elsewhere. | Full service catch up on app | UK, Ireland | [www.pulse.scot/weepulse](https://www.pulse.scot/weepulse), [www.pulse.co.uk/tinypulse](https://www.pulse.co.uk/tinypulse) |
+| Pulse Parliament | Launched 25 December 2019, Freeview. | PulseParliament+1; Pulse Button (full-service catch-up on TV); full-service catch-up for licence holders at [www.pulse.scot/parliament](https://www.pulse.scot/parliament) | Scotland | [www.pulse.scot/parliament](https://www.pulse.scot/parliament) |
 
 Historically, SBC1 and SBC2 were simply the first and second general channels, with SBC2 acting as an extension
 of SBC1; it took on its current focus on women and young adults when it relaunched as tv2 in 1999.
@@ -454,6 +455,18 @@ Pulse Newsdesk that tv3 joins after closedown. This reflects SBC's roots: it gre
 so news was woven into the main service from the start, and a separately commissioned
 news channel was never needed.
 
+Breaking news interrupts tv1 or Pulse News Radio rather than a rolling news channel, which keeps it rare and
+meaningful. The one dedicated news-adjacent service is **Pulse Parliament**, built around Scotland's two
+parliaments: the **Scottish Parliament** at Holyrood and the **European Parliament**, where Scotland's MEPs
+sit. It also follows Westminster, the Senedd and Stormont <!-- TBD: the Dáil too? -->, so parliamentary
+coverage never has to break into tv1. When the chambers aren't sitting, it carries FMQs, PMQs, a late-evening
+political analysis programme in the spirit of *Newsnight*, and weekly round-ups. Overnight it switches to an
+information-page service, carrying on the tradition of SBC Kids' teletext closedown.
+
+Pulse Parliament also acts as Pulse's breaking-news overflow. Because parliaments don't sit all the time,
+the channel has spare capacity, and when tv1 can't interrupt its schedule (during a cup final or a state
+occasion, for example), important breaking coverage can go there instead. It gives significant news a home
+without the cost, or the Charter bandwidth, of a full rolling news channel.
 #### How the line-up looked over time
 
 | Period | Channel 1 | Channel 2 | Channel 3 | Channel 4 |
