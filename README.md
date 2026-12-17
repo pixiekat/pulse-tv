@@ -77,16 +77,15 @@ Each name reflects what the organisation believed it was at the time.
 
 - Pulse began as a **family business**. Before it was a telegraph company, it was a **newspaper**, founded in
   Scotland by a family with two roots:
-  - **The Norse side** came from **Norway to Shetland**. This is the family's deep tie to the islands, and part of
-    why the **Norn revival** at Pulse Lerwick matters so much. They were very likely **fishers** at the start,
-    which is why the newspaper has always been grounded in the **trades and working people**: weather, the sea,
-    the herring markets, and news written for the people doing the work.
-  - The Norse side crossed from Norway to Shetland in the mid-1500s, not long after the islands passed to the
-    Scottish crown, when Norn was still spoken on every pier. An account of the voyage, kept by one of the family,
-    survives in the family archive, along with early correspondence written in both Norn and Scots. These are
-    some of the few written records of everyday Norn, and part of why the family has always   backed its revival.
-    The archive remains private, though portions have been gifted to the
-    Shetland Museum and Archives.
+  - **The Norse side** crossed from **Norway to Shetland** in the mid-1500s, not long after the islands passed
+    to the Scottish crown, when Norn was still spoken on every pier. This is the family's deep tie to the
+    islands, and part of why the **Norn revival** at Pulse Lerwick matters so much. They were very likely
+    **fishers** at the start, which is why the newspaper has always been grounded in the **trades and working
+    people**: weather, the sea, the herring markets, and news written for the people doing the work.
+    An account of the voyage, kept by one of the family, survives in the family archive, along with early
+    correspondence written in both Norn and Scots. These are some of the few written records of everyday Norn,
+    and part of why the family has always backed its revival. The archive remains private, though portions
+    have been gifted to the Shetland Museum and Archives.
   - **The continental side** were **Dutch printers and traders** from the Low Countries. They crossed in the
     **1600s**, when skilled Dutch migrants came to Britain for trade and specialist crafts such as printing,
     and landed on the Sussex coast at Brighthelmstone (Brighton's old name) and the nearby port of Shoreham.
@@ -95,12 +94,16 @@ Each name reflects what the organisation believed it was at the time.
     outlook, a little Parisian, a little Mediterranean, to balance the Norse side's Scandinavian roots. That
     spirit lives on in Brighton.
   - Together, the two sides made the family what it has always been: **tradespeople and scholars**.
-- The two lines met **near London**, among the city's Dutch and Scandinavian communities, and that is where the
-  family tree begins. One branch went north to **Scotland** and
-  founded the paper in **1822**. The other kept its home in **Brighton**.
+- Like many skilled tradespeople, members of both lines were drawn to **London**, then the centre of printing
+  and trade, where they met among the city's Dutch and Scandinavian communities. That is where the family
+  tree begins. One branch went north to **Scotland** and founded the paper in **1822**. The other kept its
+  home in **Brighton**.
+  <!-- TBD: approximate date the two lines met. The London townhouse (bought after the Great Fire of 1666)
+       suggests the late 1600s, unless it belonged to the Dutch line before the two met. -->
   <!-- 1822 is chosen so the paper is never the "first": it comes after The Scotsman (1817), the
        Inverness Courier (1817) and The Manchester Guardian (1821). Bend, don't break. Paper name: TBD. -->
 - Because the newspaper came first, Pulse's **paper archive** goes back to Queen Victoria's coronation in 1838.
+  <!-- TBD: the paper was founded in 1822, so what happened to the 1822–1837 issues? Lost, or held by the trust? -->
   The Caledonian paper **shared its coronation coverage** with *The Scotsman*, *The Manchester Guardian*
   (today's *Guardian*), *The Observer*, *The Times*, *The Glasgow Herald* (today's *Herald*), and the
   *Londonderry Sentinel*, then less than a decade old.
@@ -112,7 +115,7 @@ Each name reflects what the organisation believed it was at the time.
 - This is why **Brighton was the first outpost**. Pulse was not putting England first. The first telegraph trunk
   line simply ran between two branches of the same family, with trusted relatives at both ends. The newspaper's
   southern correspondents were cousins.
-- Everything that predates the paper is held in a **family trust**: the rumoured 1621 coranto, the 1820–21
+- Everything that predates the paper is held in a **family trust**: the rumoured 1621 coranto, the 1809–1821
   letters and pamphlets, and the printing-family papers. It has been carefully preserved and passed down
   through the generations. The trust **lends** these items to the Pulse archive for digitisation, so they
   stay protected as family heritage while being shared with the nation.
@@ -141,8 +144,9 @@ Each name reflects what the organisation believed it was at the time.
 The paper was founded in 1822, about 46 years after American independence and too late to cover the War of 1812.
 The newspaper, Caledonian Telegraph, and later HBS still cover a remarkable span:
 
-- *Before the paper (unofficial):* family members wrote accounts of **George III's funeral (1820)** and
-  **George IV's coronation (1821)** in letters, pamphlets, and freelance pieces. The Brighton branch lived in
+- *Before the paper (unofficial):* family members wrote accounts of **George III's Golden Jubilee (1809)**,
+  **George III's funeral (1820)** and **George IV's coronation (1821)** in letters, pamphlets, and freelance
+  pieces. The Brighton branch lived in
   the Prince Regent's favourite town. These papers are part of the family archive, though they predate the
   1822 newspaper itself.
 - Queen Victoria's coronation (1838), with coverage shared among the partner papers
@@ -164,7 +168,7 @@ The newspaper, Caledonian Telegraph, and later HBS still cover a remarkable span
   tv1 launched, so the new Pulse flagship's first night carried one of the century's biggest stories. The
   launch was both fortunate and unfortunate: the carefully planned opening-night schedule was largely
   taken over by news coverage. (Gorbachev's televised resignation came at about 4pm GMT, an hour after
-  the Queen's Christmas message.) Pulse had no 24-hour news channel yet, so overnight tv1 **handed off to Pulse
+  the Queen's Christmas message.) Pulse has never run a rolling news channel, so overnight tv1 **handed off to Pulse
   Radio's rolling news**, simulcast under a caption card, to keep viewers with the story. Meanwhile **SBC2 took
   over some of tv1's displaced launch programmes**. That produced a lovely quirk: part of the brand-new tv1's
   launch day actually went out under the old SBC2 name. Putting the news on SBC2 instead was never really an option: tv1
@@ -354,7 +358,7 @@ Pulse Sport is officially impartial. In practice, everyone is a wee bit Celtic. 
   and entertainment programming.
 - Pulse TV3: aimed at young adults. It airs children's programming during the day and switches to shows for young
   adults in the evening, including US and Canadian imports.
-- weePulse: launched on 1 July 2019, this channel is dedicated to the wee ones, with programming from 7am to 7pm.
+- weePulse: relaunched on 1 July 2000 (formerly SBC Kids), this channel is dedicated to the wee ones, with programming from 7am to 7pm.
   Outside Scotland it's branded **tinyPulse**, because "wee" is Scottish and "tiny" reads naturally elsewhere.
   Both brands share the same graphics: a **little mouse with oversized round glasses, peeking out from behind the Pulse logo**. It fits either
   name, so only the word changes. (In Scotland, the mouse is a nod to Burns's "To a Mouse": *wee, sleekit,
@@ -382,7 +386,7 @@ Pulse never signs off. Overnight it keeps a human on duty in a different way on 
 
 - **Music radio** keeps **live DJs** overnight, with requests and dedications for the night shift.
 - **Pulse News** (radio and TV) has no anchored programmes or presenters overnight, but the **news desk stays
-  staffed**, so breaking stories are still handled as they happen. tv3 joins Pulse News overnight.
+  staffed**, so breaking stories are still handled as they happen. tv3 joins the Pulse Newsdesk overnight.
 
 ### The overnight wheel
 
@@ -411,7 +415,7 @@ than by Pulse staff.
   who already live in war zones have no choice about the danger, and their stories are important to see. The
   aim is to never encourage untrained observers to go looking for war zones or dangerous places.
 - **Duty of care:** contributors in conflict zones get a contact on the news desk and signposting to support.
-- **Contributor protection:** location metadata stripped automatically, and options to blur   faces or stay
+- **Contributor protection:** location metadata stripped automatically, and options to blur faces or stay
   anonymous, which protects those in regions with regimes with restrictions on speech.
 
 ## weePulse Flagship: *Hamish*
@@ -466,7 +470,7 @@ weePulse's flagship cartoon is a gentle, everyday show in the spirit of *Arthur*
 | tv1 | Official name: SBC. Launched 25 December 1991, Freeview & Sky (In early 1950s as SBC1) | Pulse1+1 | UK, Ireland | [www.pulse.co.uk/tv1](https://www.pulse.co.uk/tv1) |
 | tv1 Alba | Launched 30 November 1991 (St Andrew's Day), Freeview | Pulse1+1 | Scotland | [www.pulse.scot/tv1](https://www.pulse.scot/tv1) |
 | tv2 | Launched 1 January 1999, Freeview & Sky. Aimed at women and young adults (In 1960s as SBC2) | Pulse2+1 | Ireland, Northern Ireland (regional programming), Scotland, England, Wales | [www.pulse.scot/tv2](https://www.pulse.scot/tv2), [www.pulse.ie/tv](https://www.pulse.ie/tv) |
-| tv3 | Launched 1 October 2005, Freeview. Aimed at young adults. Children's programming in the daytime and programmes for young adults in the evening. Airs young adult in-house programming from the Celtic nations, supplemented with Canadian, Australian, and New Zealand imports. Joins the Pulse newsdesk overnight. | Pulse3+1 | Scotland, England, Wales, Ireland (regional variant), and Northern Ireland | [www.pulse.scot/tv3](https://www.pulse.scot/tv3) |
+| tv3 | Launched 1 October 2005, Freeview. Aimed at young adults. Children's programming in the daytime and programmes for young adults in the evening. Airs young adult in-house programming from the Celtic nations, supplemented with Canadian, Australian, and New Zealand imports. Joins the Pulse Newsdesk overnight. | Pulse3+1 | Scotland, England, Wales, Ireland (regional variant), and Northern Ireland | [www.pulse.scot/tv3](https://www.pulse.scot/tv3) |
 | weePulse / tinyPulse | Relaunched as weePulse on 1 July 2000. Formerly SBC Kids (from the 1970s). Aimed at tots and children. Runs 7 to 7. Branded **weePulse** in Scotland and **tinyPulse** elsewhere. | Full service catch up on app | UK, Ireland | [www.pulse.scot/weepulse](https://www.pulse.scot/weepulse), [www.pulse.co.uk/tinypulse](https://www.pulse.co.uk/tinypulse) |
 | Pulse Parliament | Launched 25 December 2019, Freeview. | PulseParliament+1; Pulse Button (full-service catch-up on TV); full-service catch-up for licence holders at [www.pulse.scot/parliament](https://www.pulse.scot/parliament) | Scotland | [www.pulse.scot/parliament](https://www.pulse.scot/parliament) |
 
@@ -483,13 +487,11 @@ last channel to make the SBC-to-Pulse switch, broadening its audience to tots an
 
 Pulse deliberately has no rolling news channel. News has always lived at the heart of the main channel,
 first on SBC1 and now on tv1, and Pulse News is a service rather than a channel: bulletins through the day,
-and the overnight
-Pulse Newsdesk that tv3 joins after closedown. This reflects SBC's roots: it grew out of a telegraph news arm,
-so news was woven into the main service from the start, and a separately commissioned
+and the overnight Pulse Newsdesk that tv3 joins after closedown. This reflects SBC's roots: it grew out of a
+telegraph news arm, so news was woven into the main service from the start, and a separately commissioned
 news channel was never needed.
 
-Breaking news interrupts tv1 or Pulse News Radio rather than a rolling news channel, which keeps it rare and
-meaningful. The one dedicated news-adjacent service is **Pulse Parliament**, built around Scotland's two
+Breaking news interrupts tv1 or Pulse News Radio, which keeps it rare and meaningful. The one dedicated news-adjacent service is **Pulse Parliament**, built around Scotland's two
 parliaments: the **Scottish Parliament** at Holyrood and the **European Parliament**, where Scotland's MEPs
 sit. It also follows Westminster, the Senedd and Stormont <!-- TBD: the Dáil too? -->, so parliamentary
 coverage never has to break into tv1. When the chambers aren't sitting, it carries FMQs, PMQs, a late-evening
@@ -558,7 +560,7 @@ content made for Scotland is not available outside its borders.
 
 - **HBS and TV:** HBS was radio, telegraph, and wartime newsreels only. Television began with SBC and SBC1.
 - **Pulse Three (radio) vs tv3:** the radio station dates from the 1990s new wave and alternative boom. tv3 is
-  the 2017 launch. Pulse One and Pulse Two radio are the historical services.
+  the 2005 launch. Pulse One and Pulse Two radio are the historical services.
 
 **Settled for now (may be revised)**
 
