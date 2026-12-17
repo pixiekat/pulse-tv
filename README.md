@@ -551,6 +551,14 @@ content made for Scotland is not available outside its borders.
 - accounts.gov.scot: Government services single sign-on service.
 - hco.gov.scot: Highland Communications Office
 - broadcasting.gov.scot: SBC Communications cabinet office.
+- parliament.gov.scot: Parliament website, home of official Parliament broadcasts from Pulse Parliament.
+- sbc.gov.scot: the broadcaster's official address, matching tv1's legal name, SBC.
+
+In Scotland, official bodies use reserved second-level domains such as `gov.scot` and `edu.scot`, so
+citizens can tell at a glance that a site is genuinely official. Plain `.scot` addresses are for citizens
+and businesses. The broadcaster keeps an official address at `sbc.gov.scot`, matching tv1's legal name, but
+the public, advertised face of the network is `pulse.scot`.
+<!-- Bend, don't break: in reality .scot is open to anyone. The reserved-zone convention is canon only. -->
 
 ## Continuity Notes
 
