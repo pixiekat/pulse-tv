@@ -430,15 +430,29 @@ weePulse's flagship cartoon is a gentle, everyday show in the spirit of *Arthur*
 
 | Channel | Description | Time Shift Channel | Regions | Website |
 | --- | --- | --- | --- | --- |
-| tv1 | Official name: SBC. Launched 25 December 1991, Freeview & Sky (In early 50's as SBC1) | Pulse+1 | UK, Ireland | [www.pulse.co.uk/tv1](https://www.pulse.co.uk/tv1) |
-| tv1 Alba | Launched 30 November 1991 (St Andrew's Day), Freeview | Pulse+1 | Scotland | [www.pulse.scot/tv1](https://www.pulse.scot/tv1) |
-| tv2 | Launched 1 January 1999, Freeview & Sky. Aimed at women and young adults (In 60's as SBC2) | Pulse2+1 | Ireland, Northern Ireland (regional programming), Scotland, England, Wales | [www.pulse.scot/tv2](https://www.pulse.scot/tv2), [www.pulse.ie/tv](https://www.pulse.ie/tv) |
-| tv3 | Launched 1 October 2017, Freeview. Aimed at young adults. Children's programming in the daytime and programmes for young adults in the evening. Airs young adult in-house programming from the Celtic nations, supplemented with Canadian, Australian, and New Zealand imports. Joins Pulse News overnight | Pulse3+1 | Scotland, England, Wales, Ireland (regional variant), and Northern Ireland | [www.pulse.scot/tv3](https://www.pulse.scot/tv3) |
-| weePulse / tinyPulse | Launched 1 July 2019, aimed at tots and children. Runs 7 to 7. Branded **weePulse** in Scotland and **tinyPulse** elsewhere. | Full service catch up on app | UK, Ireland | [www.pulse.scot/weepulse](https://www.pulse.scot/weepulse), [www.pulse.co.uk/tinypulse](https://www.pulse.co.uk/tinypulse) |
+| tv1 | Official name: SBC. Launched 25 December 1991, Freeview & Sky (In early 1950s as SBC1) | Pulse1+1 | UK, Ireland | [www.pulse.co.uk/tv1](https://www.pulse.co.uk/tv1) |
+| tv1 Alba | Launched 30 November 1991 (St Andrew's Day), Freeview | Pulse1+1 | Scotland | [www.pulse.scot/tv1](https://www.pulse.scot/tv1) |
+| tv2 | Launched 1 January 1999, Freeview & Sky. Aimed at women and young adults (In 1960s as SBC2) | Pulse2+1 | Ireland, Northern Ireland (regional programming), Scotland, England, Wales | [www.pulse.scot/tv2](https://www.pulse.scot/tv2), [www.pulse.ie/tv](https://www.pulse.ie/tv) |
+| tv3 | Launched 1 October 2005, Freeview. Aimed at young adults. Children's programming in the daytime and programmes for young adults in the evening. Airs young adult in-house programming from the Celtic nations, supplemented with Canadian, Australian, and New Zealand imports. Joins the Pulse newsdesk overnight. | Pulse3+1 | Scotland, England, Wales, Ireland (regional variant), and Northern Ireland | [www.pulse.scot/tv3](https://www.pulse.scot/tv3) |
+| weePulse / tinyPulse | Relaunched as weePulse on 1 July 2000. Formerly SBC Kids (from the 1970s). Aimed at tots and children. Runs 7 to 7. Branded **weePulse** in Scotland and **tinyPulse** elsewhere. | Full service catch up on app | UK, Ireland | [www.pulse.scot/weepulse](https://www.pulse.scot/weepulse), [www.pulse.co.uk/tinypulse](https://www.pulse.co.uk/tinypulse) |
 
-Historically, SBC1 and SBC2 were simply the first and second **general channels**, with SBC2 acting as an
-extension of SBC1. SBC2 changed to its current format, aimed at women and young adults, when it relaunched
-as tv2 on 1 January 1999, to keep up with the times.
+Historically, SBC1 and SBC2 were simply the first and second general channels, with SBC2 acting as an extension
+of SBC1; it took on its current focus on women and young adults when it relaunched as tv2 in 1999.
+
+The SBC-to-Pulse rebrand rolled out across the 1990s, beginning with tv1 Alba on St Andrew's Day 1991 and
+ending when SBC Kids relaunched as weePulse in 2000. tv3 followed in 2005 as Pulse's first all-new channel.
+
+weePulse began in the 1970s as **SBC Kids**, a dayparted schools service for primary-age children,
+running 07:00–19:00. After closedown, the frequency carried either an SBC1 simulcast or SBC's teletext
+service <!-- TBD: name of SBC's Ceefax-style service -->. It relaunched as weePulse on 1 July 2000, the
+last channel to make the SBC-to-Pulse switch, broadening its audience to tots and young children.
+
+Pulse deliberately has no rolling news channel. News has always lived at the heart of the main channel,
+first on SBC1 and now on tv1, and Pulse News is a service rather than a channel: bulletins through the day,
+and the overnight
+Pulse Newsdesk that tv3 joins after closedown. This reflects SBC's roots: it grew out of a telegraph news arm,
+so news was woven into the main service from the start, and a separately commissioned
+news channel was never needed.
 
 #### How the line-up looked over time
 
