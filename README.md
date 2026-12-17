@@ -1,4 +1,4 @@
-# The Pulse Radio Network
+# Caledonian Wireless & Telegraph / Highland Broadcasting Service
 
 > [!NOTE]
 > **Pulse is fictional.** This is part of an original, creative fictional broadcasting universe. The Pulse concept
