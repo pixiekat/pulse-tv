@@ -467,6 +467,14 @@ Pulse Parliament also acts as Pulse's breaking-news overflow. Because parliament
 the channel has spare capacity, and when tv1 can't interrupt its schedule (during a cup final or a state
 occasion, for example), important breaking coverage can go there instead. It gives significant news a home
 without the cost, or the Charter bandwidth, of a full rolling news channel.
+
+*Draft ideas (not yet canon)*:
+
+- **Celtic Parliament** *(draft, not canon: breaks current continuity)*: a union parliament of the
+  independent Celtic nations (Scotland, Wales, an all-Ireland Ireland, and Cornwall). Major sittings would
+  be breaking-news events on tv1, with full coverage on Pulse Parliament.
+  <!-- TBD: Brittany and Isle of Man membership; seat of the parliament -->
+
 #### How the line-up looked over time
 
 | Period | Channel 1 | Channel 2 | Channel 3 | Channel 4 |
