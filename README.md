@@ -171,6 +171,39 @@ The newspaper, Caledonian Telegraph, and later HBS still cover a remarkable span
   (SBC1) is the historic prime channel, the heritage home of national moments, so the big story went there,
   even on its own launch night.
 
+### Royal occasions through the years
+
+The family, and later SBC and Pulse, have reported every major royal occasion in whatever medium the era
+allowed: print, then the telegraph, then radio and television.
+
+| Event | Date | Medium | Notes |
+| --- | --- | --- | --- |
+| Golden Jubilee of George III | 1809 | Print | Covered by the family's printing side and personal correspondence. |
+| Funeral of George III | 16 February 1820 | Print | Before the electric telegraph; covered by the family's printing side. |
+| Coronation of George IV | 19 July 1821 | Print | Broadsheets and pamphlets. |
+| Coronation of Victoria | 28 June 1838 | Print | On the cusp of the telegraph era; mostly print. |
+| Golden Jubilee of Victoria | 1887 | Telegraph and print | |
+| Diamond Jubilee of Victoria | 1897 | Telegraph and print | |
+| Funeral of Victoria | 2 February 1901 | Telegraph | The telegraph news arm in its prime. |
+| Silver Jubilee of George V | 1935 | Telegraph, radio and correspondence | |
+| Wedding of Elizabeth and Philip | 20 November 1947 | Radio, wire and print | Before SBC1 television. |
+| Coronation of Elizabeth II | 2 June 1953 | SBC1 | Pooled pictures inside the Abbey; SBC's own crews outside, [in the rain](https://weatherspark.com/h/m/45062/1953/6/Historical-Weather-in-June-1953-in-London-United-Kingdom). |
+| Silver Jubilee of Elizabeth II | 1977 | SBC1 | |
+| Wedding of Charles and Diana | 29 July 1981 | SBC1 | Wall-to-wall coverage. |
+| Birth of Prince William | 21 June 1982 | SBC1 | News coverage. |
+| Birth of Prince Harry | 15 September 1984 | SBC1 | News coverage. |
+| Ruby Jubilee of Elizabeth II | 1992 | Radio and print | |
+| Divorce of Charles and Diana | 28 August 1996 | tv1 | News coverage only. |
+| Funeral of Diana, Princess of Wales | 6 September 1997 | tv1 and SBC2 | During the rebrand; SBC2 still under its old name. |
+| Golden Jubilee of Elizabeth II | 2002 | tv1, tv2, radio and print | |
+| Wedding of William and Catherine | 29 April 2011 | tv1 <!-- TBD: other channels? --> | The first big multichannel royal wedding. |
+| Diamond Jubilee of Elizabeth II | 2012 | tv1, tv2, tv3, radio and print | Thames river pageant in the pouring rain; the Duke of Edinburgh was taken to hospital partway through the celebrations. |
+| Sapphire Jubilee of Elizabeth II | 2017 | Radio and print | |
+| Wedding of Harry and Meghan | 19 May 2018 | tv1 | |
+| Platinum Jubilee of Elizabeth II | 2022 | tv1, tv2, Pulse Parliament, radio and print | The first royal occasion of the Pulse Parliament era, using its spare capacity for overflow coverage. |
+| Funeral of Elizabeth II | 19 September 2022 | tv1 and tv2 | Balmoral, the cortège to Edinburgh, St Giles' Cathedral, then London. |
+| Coronation of Charles III | 6 May 2023 | tv1, tv2, Pulse Parliament and radio | Multichannel coverage. |
+
 ### Continuity
 
 - tv1 is the same channel, and holds the same archive, as **SBC1**. It was modernised rather than replaced.
