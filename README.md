@@ -397,6 +397,11 @@ weePulse's flagship cartoon is a gentle, everyday show in the spirit of *Arthur*
   the last hour before weePulse signs off. It ends with a wee pretend-midnight countdown at 7pm, so the little
   ones can bring in the New Year with Hamish and still be in bed on time.
 
+- **Her Majesty the Queen:** Queen Elizabeth II, a devoted supporter of both Scotland and childhood
+  literacy, appeared in the Hamish books several times. Most famously, on **Christmas Day 1985** she lent
+  her voice to a special Hamish broadcast featuring Her Majesty, her corgis, and Balmoral. It was
+  simulcast on **SBC1 and SBC Kids** and remains one of the highest-rated broadcasts in SBC history.
+
 *Draft ideas (not yet canon):*
 
 - **Other friends:** a dozy Highland coo, a chatty red squirrel, a visiting Shetland puffin who brings in Norn
