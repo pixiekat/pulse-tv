@@ -510,14 +510,16 @@ without the cost, or the Charter bandwidth, of a full rolling news channel.
 
 #### How the line-up looked over time
 
-| Period | Channel 1 | Channel 2 | Channel 3 | Channel 4 |
-| --- | --- | --- | --- | --- |
-| Early '50s–'60s | SBC1 | — | — | — |
-| '60s–1991 | SBC1 | SBC2 | — | — |
-| 1991–1998 | **tv1** (Pulse brand) | SBC2 (old name kept) | — | — |
-| 1999–2017 | tv1 | **tv2** (new format) | — | — |
-| 2017–2019 | tv1 | tv2 | **tv3** | — |
-| 2019– | tv1 | tv2 | tv3 | **weePulse** (tinyPulse outside Scotland) |
+| Period | Channel 1 | Channel 2 | Channel 3 | Channel 4 | News/Affairs |
+| --- | --- | --- | --- | --- | --- |
+| 1950s–1960s | SBC1 | — | — | — | — |
+| 1960s–1970s | SBC1 | SBC2 | — | — | — |
+| 1970s–1991 | SBC1 | SBC2 | — | **SBC Kids** | — |
+| 1991–1998 | **tv1** (Pulse brand) | SBC2 (old name kept) | — | SBC Kids | — |
+| 1999–2000 | tv1 | **tv2** (new format) | — | SBC Kids | — |
+| 2000–2005 | tv1 | tv2 | — | **weePulse**/**tinyPulse** | — |
+| 2005–2019 | tv1 | tv2 | **tv3** | weePulse/tinyPulse | — |
+| 2019– | tv1 | tv2 | tv3 | weePulse/tinyPulse | **Pulse Parliament** |
 
 The rebrand was staggered because of **funding**. Before independence, the money didn't stretch to
 relaunching every channel at once, so tv1 got the new look first and SBC2 waited until 1999. The tv2
