@@ -333,6 +333,45 @@ Nothing has to go through London.
 
 Pulse Sport is officially impartial. In practice, everyone is a wee bit Celtic. 🍀
 
+Sport is one of the oldest things the broadcaster does. Long before television, the family paper and then
+Caledonian Telegraph carried the results: derbies, cricket scores and race meetings came down the wire as fast as
+anything else, and readers in the villages along the telegraph lines often heard them first. HBS kept the habit
+on the wireless, and SBC carried it onto television. Pulse Sport is the modern name for that same thread.
+
+On radio, sport has always lived on the **SBC Home Service**, alongside the news it grew up with: live
+commentaries, and the Saturday teatime results read out score by score.
+
+Highlights from the sports archive:
+
+- **Football from the very start**, including the first international match, Scotland v England at Hamilton
+  Crescent in Glasgow on 30 November 1872 (a 0–0 draw).
+- **Celtic, always.** The club's founding in 1887 by Brother Walfrid, to feed the poor of Glasgow's East End,
+  and its first-ever match on 28 May 1888: a 5–2 win over Rangers. A charitable club for working people was
+  exactly the kind of story the family paper was made for. 🍀 The family were Lerwick and Inverness people, and
+  followed their local clubs on Saturdays, Inverness's **Caledonian FC** (1885) above all, a name that suited a
+  Caledonian family business. (Caledonian merged with Inverness Thistle in 1994 to form Inverness Caledonian
+  Thistle.) But Celtic was big enough to reach every corner of Scotland, and the telegraph usually got the
+  Glasgow scores to Lerwick first. Local clubs for Saturdays, Celtic for the heart.
+- **Test cricket and the Ashes**: scorecards and match reports from the first Test in Melbourne (1877) and the
+  birth of the Ashes (1882), with scores from Australia arriving by the new undersea cable, opened in 1872.
+  Some slips still carry the telegraph clerks' shorthand.
+- **Wimbledon**, from the first Championships in 1877.
+- **Horse racing**: the Derby, the Grand National and the rest of the racing calendar, a fixture of the results
+  service from the telegraph days and still beloved by older listeners and viewers.
+- **Boxing on SBC** in the 1950s, one of the early television era's big Saturday-night draws, including a special
+  **Boxing Day bout** every year, a tradition born mostly from the pun.
+- **The first Super Bowl** (15 January 1967), covered in passing on the SBC Home Service as a curiosity from
+  across the Atlantic. It was radio only, so for all the archive's care, it holds no pictures of the game.
+  <!-- Bend, don't break: the full television broadcast of Super Bowl I stays lost, as it is in real life.
+       Why radio only: little British interest in 1967; the NFL and US networks held the pictures; a game
+       built around advert breaks (Super Bowl I's second-half kickoff was re-kicked because NBC was still in
+       an advert) made no sense on ad-free SBC; and a UK broadcaster holding the only full copy would be too
+       convenient. -->
+- **Super Bowl X** (18 January 1976) on **SBC1**: a highlights package the next day, since the live game fell
+  overnight in Scotland, plus the halftime show, with Up with
+  People's bicentennial production, an early taste of the modern spectacle that British audiences found
+  notable. This came years before Channel 4 made American football a British habit from 1982.
+
 - **SPFL**: every match, Celtic and Hearts above all.
 - **SWPL**: Scottish women's football.
 - **Scotland's national teams**, men's and women's.
@@ -351,7 +390,7 @@ Pulse Sport is officially impartial. In practice, everyone is a wee bit Celtic. 
 - Pulse Three (Radio): launched in the 1990s for the new wave and alternative boom (exact date TBD), this station
   caters to the new wave and alternative crowd. (Pulse One and Pulse Two radio are the historical services.)
 - Pulse Four (Radio): rock and metal.
-- Pulse News & Sport: the latest current affairs, sports coverage, and political commentary, with a Scottish
+- SBC Home Service (radio): the historic news arm, never rebranded as Pulse. The latest current affairs, sports coverage, and political commentary, with a Scottish
   perspective.
 - Pulse Talk: public affairs and political drive-time shows; the voice of Scotland's conscience.
 - Pulse TV2: aimed at women and young adults, this channel began on 1 January 1999 and features a mix of lifestyle
@@ -537,8 +576,8 @@ grown-ups watching would understand.
 | Pulse Two | Contemporary, Scottish sounds, folk, Celtic, Gaelic | [www.pulse.scot/two](https://www.pulse.scot/two) |
 | Pulse3 | New wave, alternative | [www.pulse.scot/three](https://www.pulse.scot/three) |
 | Pulse4 | Rock, metal | [www.pulse.scot/four](https://www.pulse.scot/four) |
-| News | | [www.pulse.scot/news](https://www.pulse.scot/news) |
-| Sport | | [sport.pulse.scot](https://sport.pulse.scot) |
+| SBC Home Service | News and current affairs. The historic news arm (HBS until the post-war years); never rebranded as Pulse | [www.pulse.scot/news](https://www.pulse.scot/news) |
+| Sport | Commentary and results, carried on the SBC Home Service | [sport.pulse.scot](https://sport.pulse.scot) |
 | Talk | Public affairs, political drive time | [www.pulse.scot/talk](https://www.pulse.scot/talk) |
 | Pulse na h-Alba | Broadcast in Scottish Gaelic | [alba.pulse.scot](https://alba.pulse.scot) |
 | Pulse na hÉireann | | [www.pulse.ie](https://www.pulse.ie) |
