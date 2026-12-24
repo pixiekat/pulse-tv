@@ -422,13 +422,91 @@ than by Pulse staff.
 
 weePulse's flagship cartoon is a gentle, everyday show in the spirit of *Arthur*, starring the channel's mascot.
 
+Hamish isn't only a weePulse character. He began on **SBC Kids** and, over the years, grew into the
+**broadcaster's mascot**. He pops up across the network for special occasions: festive idents on SBC1 and SBC2
+(now tv1 and tv2), Hogmanay trails, and the odd cameo beside the clock before the evening news.
+
+One much-loved example: in **1998**, when SBC Kids picked up *The Crocodile Hunter*, Hamish and Isla appeared in a
+launch ident in wee safari outfits alongside **Steve and Terri Irwin**. A conservationist and the show's endangered
+Scottish wildcat made a natural pair.
+
+The bond went deeper than an ident. During the SBC Kids years, Steve filmed a **Crocodile Hunter special in
+Scotland** for the channel, from the Highlands to the North Sea coast, which made the later tribute all the more
+poignant. The crew gave Steve a **Hamish plush** to take home, and he was
+reportedly delighted with it. He took a particular shine to **Isla**, too: a cartoon wildcat teaching children
+about a critically endangered species was exactly his kind of thing. <!-- TBD: year (1998–2000) and which wildlife featured; a search for a Scottish wildcat would suit. -->
+Footage from it later turned up in an Animal Planet compilation, the only way most viewers outside Scotland ever
+saw it.
+<!-- Bend, don't break: a one-off special made for SBC Kids, not an episode of the real series. Compilations were
+     loosely catalogued, so its footage appearing in one doesn't disturb the official episode list. -->
+
+When Steve died in **September 2006**, a quiet tribute ident ran across the whole network: Hamish and Isla on a
+rocky shore, looking out to sea through their binoculars, with nothing but the sound of the waves and **"Thank you,
+Steve"** in simple white text underneath. It was a deliberate exception to the usual idents: on every channel
+it ran on, the channel logo, normally centre stage, was moved down to the corner so that nothing overshadowed the
+moment. Afterwards, SBC quietly sent another Hamish plush to the family, for Bindi and Robert.
+
+The bond outlasted Steve. Because of the family's long history with the broadcaster, weePulse carries **Crikey!
+It's the Irwins** (from 2018) in Scotland, following Terri, Bindi and Robert at Australia Zoo.
+<!-- Bend, don't break: the show's real UK home stays with Discovery and Animal Planet. weePulse's Scottish run is a
+     canon-only exception, made because of the bond. -->
+
+SBC and Terri, through Australia Zoo's **Wildlife Warriors**, also jointly sponsor a real Scottish wildcat named
+**Isla**, after the cartoon. She lives at the **Highland Wildlife Park** near Kincraig, about an hour south of
+Inverness, as part of the **Saving Wildcats** breeding-and-release programme; the sponsorship supports the project,
+and Isla never leaves Scotland. weePulse follows her with short updates between programmes. Because they are
+filmed in Scotland, the updates count towards **ScotCon** (Made in Scotland and Place), and the Gàidhlig version
+for tv1 Alba adds Language too. They also give the Irwins a reason to visit Scotland now and then.
+<!-- TBD: when the sponsorship began, and whether Isla is among the wildcats released into the Cairngorms. -->
+<!-- Bend, don't break: animal sponsorships are ordinary fundraising and change nothing about the real project. -->
+
+The partnership also produced ***Highland Hijinks***, a weePulse Saturday-morning series with the Irwin family
+about the animals of the Highlands: three series of six episodes each, filmed in Scotland and fully ScotCon. The
+title is a callback to something Steve said while filming the Scotland special for SBC Kids, and with the
+family's blessing, the opening titles use the archive clip of Steve himself saying "Highland hijinks".
+<!-- TBD: Steve's exact line from the special. -->
+Series one and two were filmed in 2018 and 2019, each in about a month on location, which fitted around *Crikey!*,
+since that show is filmed at home at Australia Zoo. COVID stopped all travel after that, so series three followed in
+**2023**, and Bindi brought along her daughter, **Grace**, by then two years old. It coincided with
+Saving Wildcats' first releases into the Cairngorms. As fellow Commonwealth realms, Scotland and Australia made the
+travel arrangements straightforward.
+
+The best-loved moment of series three: the family meeting the real **Isla**. It wasn't staged. The crew was filming
+a keeper's routine pre-release check on Isla when the keeper, on the spur of the moment, asked Robert, who has
+worked with animals all his life, to lend a hand, staying right beside him throughout. Bindi and Grace watched
+quietly from the hide. Contact was kept to a minimum, as Saving Wildcats
+requires, so that Isla stayed wild enough to be released.
+
+In **2018**, alongside series one, *Highland Hijinks* also made ***Hamish Down Under***, an animated special in
+which Hamish and his family travelled to **Australia Zoo** to visit the Irwins, returning the favour of all their trips
+to Scotland. The Irwins appeared as cartoon animals, each one picked by the family member to represent themselves.
+In true Hamish style, it was a learning special as much as a holiday: the lessons covered Australia's animals and
+the ecology of the outback.
+
+Bindi chose an **echidna**, Terri a **platypus**, and Robert a **quokka**. Nobody chose a crocodile or a ray: the
+special was meant to be a happy one. The only crocodile in it was a small framed picture on the mantelpiece:
+**Uncle Monty**, a crocodile personification of Steve Irwin in an Aussie bush hat, a quiet nod to Steve that the
+grown-ups watching would understand.
+<!-- Why "Uncle Monty": an uncle who looks like Steve, not Steve himself. A dad would read as loss; an
+     uncle just lives far away, so the kids can smile at him rather than miss him. -->
+<!-- TBD: whether Hamish and Isla (the cartoon) appear in the links of the regular episodes too. -->
+<!-- Bend, don't break: a canon-only weePulse commission, not part of the Irwins' real filmography. Kept short
+     (three series of six) because the family is based in Australia, so filming fits around travel and their real
+     commitments. -->
+<!-- Bend, don't break: The Crocodile Hunter's real UK airings stand; SBC Kids simply picked it up a little earlier. -->
+
 - **Hamish Burns** ("Hamish"): a bookish little **mouse with oversized round glasses**. He is curious, kind,
   sometimes anxious, and always thinking. He's named after Robert Burns, author of "To a Mouse".
 - **Isla**: Hamish's best friend, a **Scottish wildcat**. She looks fierce but is soft-hearted and fiercely loyal.
   A cat and a mouse who are best friends, in the tradition of Tod and Copper or Bambi and Thumper. Isla also gives
   the show a gentle way to teach children about the critically endangered Scottish wildcat.
-- **Setting:** a cosy Highland village near Inverness, with a school, a library, a wee harbour, and consistently
-  awful weather.
+- **Setting:** Hamish is from a cosy village in **Shetland**, with a school, a library, a wee harbour, and
+  consistently awful weather. Plenty of episodes are set in and around **Inverness**, too. Making the nation's
+  favourite mouse an islander was deliberate: for most children Shetland feels as far away as Norway, but not for
+  Hamish, so every child who grows up with him feels a connection to it.
+- **Isla** is originally from **Orkney**, so the show's two best friends carry both island groups with them.
+  <!-- Real-world note: Scottish wildcats live only on the mainland, not in Orkney or Shetland. Isla's Orkney roots
+       are cartoon licence; bend, don't break. -->
 
 - **Hogmanay special:** Hamish is desperate to stay up for the bells. It airs **18:00–19:00 on 31 December**,
   the last hour before weePulse signs off. It ends with a wee pretend-midnight countdown at 7pm, so the little
