@@ -433,6 +433,9 @@ weePulse's flagship cartoon is a gentle, everyday show in the spirit of *Arthur*
 - **Hogmanay special:** Hamish is desperate to stay up for the bells. It airs **18:00–19:00 on 31 December**,
   the last hour before weePulse signs off. It ends with a wee pretend-midnight countdown at 7pm, so the little
   ones can bring in the New Year with Hamish and still be in bed on time.
+  - **Hogmanay 2026:** Hamish spends the holidays with his family on the **Isle of Skye**, exploring the islands.
+    He's explored them before, but never on a family holiday, and it's a change of scene from **2018**, when
+    *Highland Hijinks* sent him *Down Under* (see above).
 
 - **Her Majesty the Queen:** Queen Elizabeth II, a devoted supporter of both Scotland and childhood
   literacy, appeared in the Hamish books several times. Most famously, on **Christmas Day 1985** she lent
