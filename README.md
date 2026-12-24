@@ -69,7 +69,7 @@ Each name reflects what the organisation believed it was at the time.
 | 1920s–1930s | **Caledonian Wireless & Telegraph** | Took up radio when wireless arrived, keeping the telegraph name and history. |
 | WWII era | **Highland Broadcasting Service (HBS)** | Wartime public service: radio, telegraph, news, morale, and the war **newsreels**. HBS was radio and telegraph only, with no television. Renamed because it had become a public broadcasting service rather than a wireless company, and because wartime broadcasts reached an international audience who knew "the Highlands", not "Caledonia". |
 | Post-war TV boom | **Scottish Broadcasting Corporation (SBC)** | The national institution, and the start of Pulse's television. **SBC1** launched shortly after the BBC Television Service and became a staple in every Scottish home. SBC1 is the ancestor of today's tv1. |
-| 1991 onwards | **Pulse** | A modern marketing name for the expansion, bringing the broadcaster into the future: tv1 Alba (St Andrew's Day 1991), tv1 (Christmas Day 1991), and the Celtic arms. |
+| 1991 onwards | **Pulse** | A modern marketing name for the expansion, bringing the broadcaster into the future: tv1 Alba (St Andrew's Day 1991), tv1 (Christmas Day 1991), and the Celtic arms. The new name deliberately set television and music radio apart from the historic news arm, which kept its own name: the **SBC Home Service**. |
 
 ### The Founding Family
 
@@ -142,38 +142,48 @@ Each name reflects what the organisation believed it was at the time.
 ### Notable Coverage in the Archive
 
 The paper was founded in 1822, about 46 years after American independence and too late to cover the War of 1812.
-The newspaper, Caledonian Telegraph, and later HBS still cover a remarkable span:
+The newspaper, Caledonian Telegraph, and later HBS, SBC and Pulse still cover a remarkable span, in whatever
+medium the era allowed. Royal occasions have their own table below.
 
-- *Before the paper (unofficial):* family members wrote accounts of **George III's Golden Jubilee (1809)**,
-  **George III's funeral (1820)** and **George IV's coronation (1821)** in letters, pamphlets, and freelance
-  pieces. The Brighton branch lived in
-  the Prince Regent's favourite town. These papers are part of the family archive, though they predate the
-  1822 newspaper itself.
-- Queen Victoria's coronation (1838), with coverage shared among the partner papers
-- The American Civil War (1861–1865)
-- The Spanish–American War (1898)
-- Harry Houdini's career (from the 1890s) and his death (1926)
-- The sinking of the Titanic (1912). The ship was built in Belfast, and its distress signals went out by wireless,
-  a story close to a telegraph and wireless company's heart.
-- The assassination of Archduke Franz Ferdinand (1914), the spark of the First World War
-- The First World War (1914–1918)
-- Lenin taking power in the October Revolution (1917)
-- The founding of the Soviet Union (1922)
-- Charles Lindbergh's solo transatlantic flight (1927)
-- Amelia Earhart's solo transatlantic flight (1932), which landed near Londonderry in Northern Ireland, and her
-  disappearance in 1937
-- The Great Depression
-- The Second World War, covered by HBS on radio and in newsreels
-- The dissolution of the Soviet Union (1991). Gorbachev resigned on **25 December 1991**, the same night
-  tv1 launched, so the new Pulse flagship's first night carried one of the century's biggest stories. The
-  launch was both fortunate and unfortunate: the carefully planned opening-night schedule was largely
-  taken over by news coverage. (Gorbachev's televised resignation came at about 4pm GMT, an hour after
-  the Queen's Christmas message.) Pulse has never run a rolling news channel, so overnight tv1 **handed off to Pulse
-  Radio's rolling news**, simulcast under a caption card, to keep viewers with the story. Meanwhile **SBC2 took
-  over some of tv1's displaced launch programmes**. That produced a lovely quirk: part of the brand-new tv1's
-  launch day actually went out under the old SBC2 name. Putting the news on SBC2 instead was never really an option: tv1
-  (SBC1) is the historic prime channel, the heritage home of national moments, so the big story went there,
-  even on its own launch night.
+| Event | Date | Medium | Notes |
+| --- | --- | --- | --- |
+| Before the paper (unofficial) | 1809–1821 | Letters, pamphlets and freelance pieces | Family accounts of George III's Golden Jubilee (1809), George III's funeral (1820) and George IV's coronation (1821). The Brighton branch lived in the Prince Regent's favourite town. Held in the family archive, though they predate the 1822 newspaper. |
+| Coronation of Queen Victoria | 28 June 1838 | Print | Coverage shared among the partner papers. |
+| The American Civil War | 1861–1865 | Telegraph and print | |
+| The Spanish–American War | 1898 | Telegraph and print | |
+| Harry Houdini's career and death | 1890s–31 October 1926 | Telegraph and print | |
+| The sinking of the Titanic | 15 April 1912 | Telegraph and print | The ship was built in Belfast, and its distress signals went out by wireless, a story close to a telegraph and wireless company's heart. |
+| Assassination of Archduke Franz Ferdinand | 28 June 1914 | Telegraph and print | The spark of the First World War. |
+| The First World War | 1914–1918 | Telegraph and print | |
+| Lenin takes power in the October Revolution | November 1917 | Telegraph and print | |
+| Founding of the Soviet Union | 30 December 1922 | Telegraph and print | |
+| Charles Lindbergh's solo transatlantic flight | 20–21 May 1927 | Wireless, telegraph and print | Caledonian Wireless & Telegraph era. |
+| Amelia Earhart's solo transatlantic flight, and her disappearance | 20–21 May 1932; 2 July 1937 | Wireless, telegraph and print | She landed near Londonderry in Northern Ireland. |
+| The Great Depression | 1929–1930s | Wireless, telegraph and print | |
+| The Second World War | 1939–1945 | HBS radio and newsreels | |
+| Launch of Sputnik 1 | 4 October 1957 | SBC1 | |
+| Assassination of JFK | 22 November 1963 | SBC1 and SBC2 | Anchored from the SBC1 Newsdesk, with SBC's global correspondents. American news, but big enough to take over both channels, a year after SBC2 launched. |
+| Apollo 11 Moon landing | 20 July 1969 | SBC1 | |
+| Dissolution of the Soviet Union | 25 December 1991 | tv1, the SBC Home Service and SBC2 | Gorbachev resigned on tv1's launch night. See below. |
+| The Yugoslav Wars | 1991–2001 | SBC1, tv1, the SBC Home Service and print | Coverage began on SBC1 with Slovenia and Croatia in June 1991 and carried on through the rebrand to tv1. The Bosnian War (1992–1995) was the heart of it. <!-- TBD: did SBC2 carry coverage too? --> |
+| The Oslo Accords | 13 September 1993 | tv1 | <!-- TBD: Pulse's angle on the story --> |
+
+#### tv1's launch night and the end of the Soviet Union
+
+Gorbachev resigned on **25 December 1991**, the same night tv1 launched, so the new Pulse flagship's first night
+carried one of the century's biggest stories. The launch was both fortunate and unfortunate: the carefully
+planned opening-night schedule was largely taken over by news coverage. (Gorbachev's televised resignation came at
+about 4pm GMT, an hour after the Queen's Christmas message.)
+
+Pulse has never run a rolling news channel, so overnight tv1 **handed off to the SBC Home Service's rolling news**,
+simulcast under a caption card, to keep viewers with the story. Meanwhile **SBC2 took over some of tv1's displaced
+launch programmes**. That produced a lovely quirk: part of the brand-new tv1's launch day actually went out on
+SBC2's frequency, still carrying tv1's branding, because the launch-night idents, continuity and trails had all
+been made in advance and still announced tv1. Off-air recordings of SBC2 from that night are prized by
+collectors, and the archive catalogues them as a special case: tv1 programmes, transmitted on SBC2.
+
+Putting the news on SBC2 instead was never really an option: tv1 (SBC1) is the historic prime channel, the
+heritage home of national moments, so the big story went there, even on its own launch night.
 
 ### Royal occasions through the years
 
@@ -424,8 +434,8 @@ Pulse Player is Pulse's streaming and catch-up service.
 Pulse never signs off. Overnight it keeps a human on duty in a different way on each side of the network.
 
 - **Music radio** keeps **live DJs** overnight, with requests and dedications for the night shift.
-- **Pulse News** (radio and TV) has no anchored programmes or presenters overnight, but the **news desk stays
-  staffed**, so breaking stories are still handled as they happen. tv3 joins the Pulse Newsdesk overnight.
+- **Pulse News** on TV and the **SBC Home Service** on radio have no anchored programmes or presenters overnight,
+  but the **news desk stays staffed**, so breaking stories are still handled as they happen. tv3 joins the Pulse Newsdesk overnight.
 
 ### The overnight wheel
 
@@ -583,16 +593,36 @@ grown-ups watching would understand.
 | Pulse na hÉireann | | [www.pulse.ie](https://www.pulse.ie) |
 | Pwls Cymru | Broadcast in Welsh | [www.pwls.cymru](https://www.pwls.cymru) |
 
+#### How the radio line-up looked over time
+
+| Period | Radio 1 | Radio 2 | Radio 3 | Radio 4 | News/Affairs/Sport | Talk |
+| --- | --- | --- | --- | --- | --- | --- |
+| Pre-1950s | — | — | — | — | HBS | — |
+| 1950s–1967 | **SBC Radio 1** | — | — | — | **SBC Home Service** | — |
+| 1967–1991 | SBC Radio 1 | **SBC Radio 2** | — | — | SBC Home Service | — |
+| 1991–2005 | **Pulse1** (Pulse brand) | **Pulse Two** | **Pulse3** | **Pulse4** | SBC Home Service | — |
+| 2005– | Pulse1 | Pulse Two | Pulse3 | Pulse4 | SBC Home Service | **Pulse Talk** |
+
+Each period starts when a new service launched: SBC Radio 1 in the 1950s, SBC Radio 2 in 1967, the Pulse brand in
+1991, and Pulse Talk in 2005. The news arm is the one constant: HBS became the **SBC Home Service** after the war,
+and it has kept that name ever since. Pulse branding is for television and music radio.
+
+<!-- TBD: exact launch years for Pulse3 (1990s new wave and alternative boom) and Pulse4 (rock, metal). -->
+<!-- TBD: SBC Radio 1's exact launch year in the 1950s. -->
+
 ### Television
 
 | Channel | Description | Time Shift Channel | Regions | Website |
 | --- | --- | --- | --- | --- |
 | tv1 | Official name: SBC. Launched 25 December 1991, Freeview & Sky (In early 1950s as SBC1) | Pulse1+1 | UK, Ireland | [www.pulse.co.uk/tv1](https://www.pulse.co.uk/tv1) |
 | tv1 Alba | Launched 30 November 1991 (St Andrew's Day), Freeview | Pulse1+1 | Scotland | [www.pulse.scot/tv1](https://www.pulse.scot/tv1) |
-| tv2 | Launched 1 January 1999, Freeview & Sky. Aimed at women and young adults (In 1960s as SBC2) | Pulse2+1 | Ireland, Northern Ireland (regional programming), Scotland, England, Wales | [www.pulse.scot/tv2](https://www.pulse.scot/tv2), [www.pulse.ie/tv](https://www.pulse.ie/tv) |
+| tv2 | Launched 1 January 1999, Freeview & Sky. Aimed at women and young adults (In 1962 as SBC2) | Pulse2+1 | Ireland, Northern Ireland (regional programming), Scotland, England, Wales | [www.pulse.scot/tv2](https://www.pulse.scot/tv2), [www.pulse.ie/tv](https://www.pulse.ie/tv) |
 | tv3 | Launched 1 October 2005, Freeview. Aimed at young adults. Children's programming in the daytime and programmes for young adults in the evening. Airs young adult in-house programming from the Celtic nations, supplemented with Canadian, Australian, and New Zealand imports. Joins the Pulse Newsdesk overnight. | Pulse3+1 | Scotland, England, Wales, Ireland (regional variant), and Northern Ireland | [www.pulse.scot/tv3](https://www.pulse.scot/tv3) |
 | weePulse / tinyPulse | Relaunched as weePulse on 1 July 2000. Formerly SBC Kids (from the 1970s). Aimed at tots and children. Runs 7 to 7. Branded **weePulse** in Scotland and **tinyPulse** elsewhere. | Full service catch up on app | UK, Ireland | [www.pulse.scot/weepulse](https://www.pulse.scot/weepulse), [www.pulse.co.uk/tinypulse](https://www.pulse.co.uk/tinypulse) |
 | Pulse Parliament | Launched 25 December 2019, Freeview. | PulseParliament+1; Pulse Button (full-service catch-up on TV); full-service catch-up for licence holders at [www.pulse.scot/parliament](https://www.pulse.scot/parliament) | Scotland | [www.pulse.scot/parliament](https://www.pulse.scot/parliament) |
+
+SBC2 launched in **1962**, the year the Beatles released "Love Me Do" and British pop began to take off. A
+second channel gave music and youth programming room alongside SBC1's news and national moments.
 
 Historically, SBC1 and SBC2 were simply the first and second general channels, with SBC2 acting as an extension
 of SBC1; it took on its current focus on women and young adults when it relaunched as tv2 in 1999.
@@ -611,7 +641,7 @@ and the overnight Pulse Newsdesk that tv3 joins after closedown. This reflects S
 telegraph news arm, so news was woven into the main service from the start, and a separately commissioned
 news channel was never needed.
 
-Breaking news interrupts tv1 or Pulse News Radio, which keeps it rare and meaningful. The one dedicated news-adjacent service is **Pulse Parliament**, built around Scotland's two
+Breaking news interrupts tv1 or the SBC Home Service, which keeps it rare and meaningful. The one dedicated news-adjacent service is **Pulse Parliament**, built around Scotland's two
 parliaments: the **Scottish Parliament** at Holyrood and the **European Parliament**, where Scotland's MEPs
 sit. It also follows Westminster, the Senedd and Stormont <!-- TBD: the Dáil too? -->, so parliamentary
 coverage never has to break into tv1. When the chambers aren't sitting, it carries FMQs, PMQs, a late-evening
@@ -634,8 +664,8 @@ without the cost, or the Charter bandwidth, of a full rolling news channel.
 
 | Period | Channel 1 | Channel 2 | Channel 3 | Channel 4 | News/Affairs |
 | --- | --- | --- | --- | --- | --- |
-| 1950s–1960s | SBC1 | — | — | — | — |
-| 1960s–1970s | SBC1 | SBC2 | — | — | — |
+| 1950s–1962 | SBC1 | — | — | — | — |
+| 1962–1970s | SBC1 | SBC2 | — | — | — |
 | 1970s–1991 | SBC1 | SBC2 | — | **SBC Kids** | — |
 | 1991–1998 | **tv1** (Pulse brand) | SBC2 (old name kept) | — | SBC Kids | — |
 | 1999–2000 | tv1 | **tv2** (new format) | — | SBC Kids | — |
@@ -687,8 +717,32 @@ the public, advertised face of the network is `pulse.scot`.
 **Settled**
 
 - **HBS and TV:** HBS was radio, telegraph, and wartime newsreels only. Television began with SBC and SBC1.
+- **Why "SBC1" in the 1950s:** the number is a **channel position** (Channel 1), a convention carried over
+  from HBS, which filed its services by dial position. It was never a count of SBC channels. On air, the
+  flagship was branded simply **SBC** until SBC2 arrived; the archive files everything from it as SBC1.
 - **Pulse Three (radio) vs tv3:** the radio station dates from the 1990s new wave and alternative boom. tv3 is
   the 2005 launch. Pulse One and Pulse Two radio are the historical services.
+- **SBC2's launch:** 1962, riding the British pop boom, which put it on air in time for JFK in November 1963.
+  This puts it a little ahead of the real BBC2 (April 1964). Bend, don't break.
+- **Radio lineage:** radio fell behind television and print after the war.
+  - **The news arm** is the longest-running service: HBS in wartime, then the **SBC Home Service**, a name it
+    has kept ever since. It was never rebranded as Pulse.
+  - **SBC Radio 1** (today's **Pulse1**) was commissioned in the 1950s specifically to break away from HBS, for
+    a teenage audience, with early American rock and British pop. It is an *extension* of HBS, not HBS itself.
+    SBC got there first: the real BBC Radio 1 didn't launch until 1967, the same year as SBC Radio 2.
+  - **SBC Radio 2** (today's **Pulse Two**) launched in 1967, carrying contemporary, Celtic and Scottish music.
+  - **Why pop came first:** HBS already carried the news, with radio shows and serials between bulletins, so
+    the older audience was served. It was the youth, with Elvis, Bill Haley and Chuck Berry crossing the
+    Atlantic and British pop following, who needed something new. Pulse Two came second and skews differently:
+    an older audience, and Scotland's own music.
+  - **Why "Pulse":** in 1991 the broadcaster wanted a name for television and music radio that was distinct
+    from the historic news arm, so the news kept its heritage name while everything else became Pulse.
+  - **Sign-offs:** through the 1990s, even after television became Pulse, radio correspondents still signed off
+    "reporting for the **SBC Home Service**". Today's combined sign-off, "*Name*, reporting for **Pulse News,
+    SBC Home Service**", is a modern habit: the news brand and the heritage service in one breath.
+    <!-- TBD: when the combined sign-off came in. -->
+- **Pulse Sport's roots:** sport coverage runs unbroken from the family paper and Caledonian Telegraph (derbies,
+  cricket, race meetings) through HBS and SBC to Pulse Sport.
 
 **Settled for now (may be revised)**
 
