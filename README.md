@@ -388,6 +388,10 @@ Highlights from the sports archive:
 - **Chelsea Women**, and *only* Chelsea Women, from the English women's game.
 - **Premier League**: produced by **Pulse Brighton**, since covering the English game is a natural fit for the
   England-facing office. It's every bit as impartial as the Scottish coverage, which is to say it leans Chelsea. 💙
+- SBC, historically, did horse-racing derbies until the government banned the practice officially. Equestrian
+  events and dog shows are still aired, however. The ban came in during the **2000s**, after independence, and
+  was aimed at racing in the style of the Kentucky Derby, where horses are pushed to run for the betting. Equestrian
+  sport is fine because nothing is forced on the horse: it is a partnership between horse and rider.
 
 ## Schedule
 
